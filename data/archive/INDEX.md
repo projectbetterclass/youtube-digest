@@ -1,10 +1,15 @@
 # 📚 Library index
 
-12244 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12249 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-11-28 | Riley Brown | [I Gave Claude Its Own GPUs (It Made a 4K Blender Movie)](https://www.youtube.com/watch?v=96dhYm4z89Y) | — | — | [transcript](96dhYm4z89Y/transcript.md) · [visuals](96dhYm4z89Y/visuals.md) |
+| 2026-11-28 | Invest with Henry | [How She Makes $30,000/Month Trading Options](https://www.youtube.com/watch?v=y7vjbheMzgk) | — | — | [transcript](y7vjbheMzgk/transcript.md) |
+| 2026-11-28 | HealthyGamerGG | [Does Weed Permanently Break Your Brain?](https://www.youtube.com/watch?v=TY4JB10xdIU) | — | — | [transcript](TY4JB10xdIU/transcript.md) |
+| 2026-11-28 | Chris Williamson | [Jensen Huang Returns, GTA VI & Hailey Bieber’s Rhode Rage - Rabbit Hole #7](https://www.youtube.com/watch?v=1rponSUD1L8) | — | — | [transcript](1rponSUD1L8/transcript.md) |
+| 2026-11-28 | JulienHimself | [Why You're Still Shy (Even When You Know Better)](https://www.youtube.com/watch?v=fk-VCGMaDfk) | — | — | [transcript](fk-VCGMaDfk/transcript.md) |
 | 2026-11-27 | David Carbutt | [Palantir Co-Founder Stunned by Elon Musk](https://www.youtube.com/watch?v=fUN_lTt_45s) | — | — | [transcript](fUN_lTt_45s/transcript.md) |
 | 2026-11-27 | Tom Nash | [🚨MAJOR BUY: Last EASY Wealth Opportunity For Decades](https://www.youtube.com/watch?v=xMXKZM2CRuQ) | — | — | [transcript](xMXKZM2CRuQ/transcript.md) · [visuals](xMXKZM2CRuQ/visuals.md) |
 | 2026-11-27 | Ben Yanes | [You'll Never Hit Upper Chest The Same After This](https://www.youtube.com/watch?v=zOcjgMkjxTk) | — | — | [transcript](zOcjgMkjxTk/transcript.md) |
