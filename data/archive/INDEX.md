@@ -1,10 +1,19 @@
 # 📚 Library index
 
-12254 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12263 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-11-30 | Chris Williamson | [Self-Doubt, Irish Shame & The Need To Be Liked – Mike Rice](https://www.youtube.com/watch?v=gmu7PuEQkh0) | — | — | [transcript](gmu7PuEQkh0/transcript.md) |
+| 2026-11-30 | Greg Isenberg | [Open Source + AI is Creating Millionaires](https://www.youtube.com/watch?v=MVUWsJIktdA) | — | — | [transcript](MVUWsJIktdA/transcript.md) · [visuals](MVUWsJIktdA/visuals.md) |
+| 2026-11-30 | Invest with Henry | [Why I Bought $722,000 of Amazon (AMZN) Stock. Should You Buy Now?](https://www.youtube.com/watch?v=0xyryXZYNug) | — | — | [transcript](0xyryXZYNug/transcript.md) |
+| 2026-11-30 | Ben Yanes | [Unfortunately, Solving Pain Is This Simple](https://www.youtube.com/watch?v=y1Wz3QNVVBU) | — | — | [transcript](y1Wz3QNVVBU/transcript.md) |
+| 2026-11-30 | Sean Nalewanyj | [Building muscle isn't that hard](https://www.youtube.com/shorts/IyfURamLJ_k) | — | — | [transcript](IyfURamLJ_k/transcript.md) · Short |
+| 2026-11-30 | Felix & Friends (Goat Academy) | [Why The Global Monetary Reset Begins NOW](https://www.youtube.com/watch?v=OPXqH2a5PK0) | — | — | [transcript](OPXqH2a5PK0/transcript.md) |
+| 2026-11-30 | Vinh Giang | [How To Be A Top 1% Conversationalist](https://www.youtube.com/watch?v=3mHEnidEC-c) | — | — | [transcript](3mHEnidEC-c/transcript.md) |
+| 2026-11-30 | David Carbutt | [Alex Karp Just Dropped a BOMBSHELL](https://www.youtube.com/watch?v=OF72m60b7dQ) | — | — | [transcript](OF72m60b7dQ/transcript.md) |
+| 2026-11-30 | The Diary Of A CEO | [He Turned Down $200 Million To Warn You: They Hid The 60-Page AI Report! \| Nate Soares](https://www.youtube.com/watch?v=RYn8d5hmKgw) | — | — | [transcript](RYn8d5hmKgw/transcript.md) |
 | 2026-11-30 | David Carbutt | [Elon Musk Leaves Audience Speechless on SpaceX](https://www.youtube.com/watch?v=dUzO8pJq3xA) | — | — | [transcript](dUzO8pJq3xA/transcript.md) |
 | 2026-11-29 | Starter Story | [I Copied a Proven App Idea. Now I Make $50K/Month](https://www.youtube.com/watch?v=6otF6mgxzNs) | — | — | [transcript](6otF6mgxzNs/transcript.md) · [visuals](6otF6mgxzNs/visuals.md) |
 | 2026-11-29 | Chris Williamson | [3,000 people, 2g caffeine & 1 girl on the bus.](https://www.youtube.com/watch?v=N048w1prhFs) | — | — | [transcript](N048w1prhFs/transcript.md) |
