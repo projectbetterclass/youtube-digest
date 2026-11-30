@@ -1,10 +1,15 @@
 # 📚 Library index
 
-12249 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12254 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-11-30 | David Carbutt | [Elon Musk Leaves Audience Speechless on SpaceX](https://www.youtube.com/watch?v=dUzO8pJq3xA) | — | — | [transcript](dUzO8pJq3xA/transcript.md) |
+| 2026-11-29 | Starter Story | [I Copied a Proven App Idea. Now I Make $50K/Month](https://www.youtube.com/watch?v=6otF6mgxzNs) | — | — | [transcript](6otF6mgxzNs/transcript.md) · [visuals](6otF6mgxzNs/visuals.md) |
+| 2026-11-29 | Chris Williamson | [3,000 people, 2g caffeine & 1 girl on the bus.](https://www.youtube.com/watch?v=N048w1prhFs) | — | — | [transcript](N048w1prhFs/transcript.md) |
+| 2026-11-29 | Alex Hormozi | [Unfortunately, Business Really Is This Simple](https://www.youtube.com/watch?v=oUmxbNB6BH0) | — | — | [transcript](oUmxbNB6BH0/transcript.md) · [visuals](oUmxbNB6BH0/visuals.md) |
+| 2026-11-29 | New Money | [The AI Trade Is Now In Uncharted Territory...](https://www.youtube.com/watch?v=ZGJSxVq8bHo) | — | — | [transcript](ZGJSxVq8bHo/transcript.md) · [visuals](ZGJSxVq8bHo/visuals.md) |
 | 2026-11-28 | Riley Brown | [I Gave Claude Its Own GPUs (It Made a 4K Blender Movie)](https://www.youtube.com/watch?v=96dhYm4z89Y) | — | — | [transcript](96dhYm4z89Y/transcript.md) · [visuals](96dhYm4z89Y/visuals.md) |
 | 2026-11-28 | Invest with Henry | [How She Makes $30,000/Month Trading Options](https://www.youtube.com/watch?v=y7vjbheMzgk) | — | — | [transcript](y7vjbheMzgk/transcript.md) |
 | 2026-11-28 | HealthyGamerGG | [Does Weed Permanently Break Your Brain?](https://www.youtube.com/watch?v=TY4JB10xdIU) | — | — | [transcript](TY4JB10xdIU/transcript.md) |
