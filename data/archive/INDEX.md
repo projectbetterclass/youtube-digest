@@ -1,10 +1,13 @@
 # 📚 Library index
 
-12263 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12266 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-01 | Tom Nash | [I'M UP 730%. HERE IS MY TOP 2027 PICK.](https://www.youtube.com/watch?v=Yq38pe4Kzmw) | — | — | [transcript](Yq38pe4Kzmw/transcript.md) · [visuals](Yq38pe4Kzmw/visuals.md) |
+| 2026-12-01 | David Carbutt | [Huge SpaceX Announcement!](https://www.youtube.com/watch?v=enWj_0PdsJg) | — | — | [transcript](enWj_0PdsJg/transcript.md) |
+| 2026-11-30 | Invest with Henry | [SOFI Investors: Do THIS Now!](https://www.youtube.com/watch?v=pRendPxNxRg) | — | — | [transcript](pRendPxNxRg/transcript.md) |
 | 2026-11-30 | Chris Williamson | [Self-Doubt, Irish Shame & The Need To Be Liked – Mike Rice](https://www.youtube.com/watch?v=gmu7PuEQkh0) | — | — | [transcript](gmu7PuEQkh0/transcript.md) |
 | 2026-11-30 | Greg Isenberg | [Open Source + AI is Creating Millionaires](https://www.youtube.com/watch?v=MVUWsJIktdA) | — | — | [transcript](MVUWsJIktdA/transcript.md) · [visuals](MVUWsJIktdA/visuals.md) |
 | 2026-11-30 | Invest with Henry | [Why I Bought $722,000 of Amazon (AMZN) Stock. Should You Buy Now?](https://www.youtube.com/watch?v=0xyryXZYNug) | — | — | [transcript](0xyryXZYNug/transcript.md) |
