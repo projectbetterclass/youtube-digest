@@ -1,10 +1,18 @@
 # 📚 Library index
 
-12271 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12279 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-02 | Invest with Henry | [SOFI: I Won't Say it Again. Buy LEAPs Thursday 9:30am](https://www.youtube.com/watch?v=CtiHRbAtS3s) | — | — | [transcript](CtiHRbAtS3s/transcript.md) |
+| 2026-12-02 | Starter Story | [I Can't Code. My App Makes $15K/Month](https://www.youtube.com/watch?v=u3U65SIEWfg) | — | — | [transcript](u3U65SIEWfg/transcript.md) · [visuals](u3U65SIEWfg/visuals.md) |
+| 2026-12-02 | HealthyGamerGG | [Why Child Stars Fall Apart](https://www.youtube.com/watch?v=qNJAI2PQt5I) | — | — | [transcript](qNJAI2PQt5I/transcript.md) |
+| 2026-12-02 | Chris Williamson | [Thank God Chernobyl Happened In Such A Brutal Country](https://www.youtube.com/watch?v=wK8TknMPb9c) | — | — | [transcript](wK8TknMPb9c/transcript.md) |
+| 2026-12-02 | David Carbutt | [Elon Musk & Jensen Huang in Huge New Partnership](https://www.youtube.com/watch?v=GR_bWVb3atw) | — | — | [transcript](GR_bWVb3atw/transcript.md) |
+| 2026-12-02 | Ben Yanes | [How to fix turned-out feet in 2 simple steps!](https://www.youtube.com/shorts/VV09qV_sOJ0) | — | — | [transcript](VV09qV_sOJ0/transcript.md) · Short |
+| 2026-12-02 | Ben Yanes | [How to fix anterior tilt in 3 simple steps!](https://www.youtube.com/shorts/IutX-RpwfRA) | — | — | [transcript](IutX-RpwfRA/transcript.md) · Short |
+| 2026-12-02 | Ben Yanes | [Optimal for Who? A Biomechanics Q&A](https://www.youtube.com/watch?v=g9hgYKdDMSE) | — | — | [transcript](g9hgYKdDMSE/transcript.md) |
 | 2026-12-02 | David Carbutt | [IGNORE EVERYONE AND FOCUS ON YOURSELF - Warren Buffett Motivational Speech](https://www.youtube.com/watch?v=Lt15G5RW2m8) | — | — | [transcript](Lt15G5RW2m8/transcript.md) |
 | 2026-12-02 | David Carbutt | [Elon Musk Stuns Host!](https://www.youtube.com/watch?v=rZeE-0Gld_o) | — | — | [transcript](rZeE-0Gld_o/transcript.md) |
 | 2026-12-01 | Felix & Friends (Goat Academy) | [The Biggest Investment Opportunity of Your Life \| Felix Prehn](https://www.youtube.com/watch?v=BB08Z3vho5I) | — | — | [transcript](BB08Z3vho5I/transcript.md) |
