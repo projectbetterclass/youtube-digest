@@ -1,10 +1,15 @@
 # 📚 Library index
 
-12266 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12271 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-02 | David Carbutt | [IGNORE EVERYONE AND FOCUS ON YOURSELF - Warren Buffett Motivational Speech](https://www.youtube.com/watch?v=Lt15G5RW2m8) | — | — | [transcript](Lt15G5RW2m8/transcript.md) |
+| 2026-12-02 | David Carbutt | [Elon Musk Stuns Host!](https://www.youtube.com/watch?v=rZeE-0Gld_o) | — | — | [transcript](rZeE-0Gld_o/transcript.md) |
+| 2026-12-01 | Felix & Friends (Goat Academy) | [The Biggest Investment Opportunity of Your Life \| Felix Prehn](https://www.youtube.com/watch?v=BB08Z3vho5I) | — | — | [transcript](BB08Z3vho5I/transcript.md) |
+| 2026-12-01 | HealthyGamerGG | [Dr K Answers Your Questions About Porn Addiction](https://www.youtube.com/watch?v=6pCWEBuZUcU) | — | — | [transcript](6pCWEBuZUcU/transcript.md) |
+| 2026-12-01 | Chris Williamson | [The Hailey Bieber Situation Is Confusing](https://www.youtube.com/watch?v=Iz6zaTz9YCU) | — | — | [transcript](Iz6zaTz9YCU/transcript.md) |
 | 2026-12-01 | Tom Nash | [I'M UP 730%. HERE IS MY TOP 2027 PICK.](https://www.youtube.com/watch?v=Yq38pe4Kzmw) | — | — | [transcript](Yq38pe4Kzmw/transcript.md) · [visuals](Yq38pe4Kzmw/visuals.md) |
 | 2026-12-01 | David Carbutt | [Huge SpaceX Announcement!](https://www.youtube.com/watch?v=enWj_0PdsJg) | — | — | [transcript](enWj_0PdsJg/transcript.md) |
 | 2026-11-30 | Invest with Henry | [SOFI Investors: Do THIS Now!](https://www.youtube.com/watch?v=pRendPxNxRg) | — | — | [transcript](pRendPxNxRg/transcript.md) |
