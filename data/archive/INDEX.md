@@ -1,10 +1,19 @@
 # 📚 Library index
 
-12282 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12291 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-03 | David Carbutt | [Internet Breaks w/ NVIDIA CEO Hammered by Congress](https://www.youtube.com/watch?v=ETJb_n_mXiA) | — | — | [transcript](ETJb_n_mXiA/transcript.md) |
+| 2026-12-03 | Riley Brown | [ChatGPT Just Changed ALOT (Here's How I Use The New App)](https://www.youtube.com/watch?v=d9DXwtHdqgw) | — | — | [transcript](d9DXwtHdqgw/transcript.md) · [visuals](d9DXwtHdqgw/visuals.md) |
+| 2026-12-03 | Chris Williamson | [The Brutal Truth About Medieval Warfare - Dan Jones (4K)](https://www.youtube.com/watch?v=G7buIXLXqMU) | — | — | [transcript](G7buIXLXqMU/transcript.md) |
+| 2026-12-03 | Greg Isenberg | [Voice AI is getting too good](https://www.youtube.com/watch?v=fEq_UxAnMVg) | — | — | [transcript](fEq_UxAnMVg/transcript.md) · [visuals](fEq_UxAnMVg/visuals.md) |
+| 2026-12-03 | David Carbutt | [Inside SpaceX's $738 Million Gamble](https://www.youtube.com/watch?v=wpkvpoJdTxc) | — | — | [transcript](wpkvpoJdTxc/transcript.md) |
+| 2026-12-03 | Ben Yanes | [The Truth About Preacher Curls](https://www.youtube.com/watch?v=DtzbmKedTDU) | — | — | [transcript](DtzbmKedTDU/transcript.md) |
+| 2026-12-03 | Sean Nalewanyj | [Missed a day of creatine? (Unacceptable)](https://www.youtube.com/shorts/JvRbz55g1uU) | — | — | [transcript](JvRbz55g1uU/transcript.md) · Short |
+| 2026-12-03 | JulienHimself | [I'm Glad You're NOT My Mother (And I Mean It)](https://www.youtube.com/watch?v=LljH3Qt-POI) | — | — | [transcript](LljH3Qt-POI/transcript.md) |
+| 2026-12-03 | The Diary Of A CEO | [He Made 12 Predictions, Most Came True: Prepare For The Great AI Reckoning! \| Michael Cembalest](https://www.youtube.com/watch?v=H09zz0PMOIQ) | — | — | [transcript](H09zz0PMOIQ/transcript.md) |
 | 2026-12-02 | Riley Brown | [How Smart People Will Use AI in 2027 (9 Insane Use Cases)](https://www.youtube.com/watch?v=bkPkPmwCaU0) | — | — | [transcript](bkPkPmwCaU0/transcript.md) · [visuals](bkPkPmwCaU0/visuals.md) |
 | 2026-12-02 | Ticker Symbol: YOU | [Top 3 Stocks I'm Doubling Down On Before 2027](https://www.youtube.com/watch?v=Ces1V7Bw6TA) | — | — | [transcript](Ces1V7Bw6TA/transcript.md) · [visuals](Ces1V7Bw6TA/visuals.md) |
 | 2026-12-02 | Leila Hormozi | [Give Me 17 Minutes, And I’ll Make ANYONE Respect You As A Leader](https://www.youtube.com/watch?v=ATVKcLpwd_s) | — | — | [transcript](ATVKcLpwd_s/transcript.md) |
