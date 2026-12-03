@@ -1,10 +1,13 @@
 # 📚 Library index
 
-12279 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12282 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-02 | Riley Brown | [How Smart People Will Use AI in 2027 (9 Insane Use Cases)](https://www.youtube.com/watch?v=bkPkPmwCaU0) | — | — | [transcript](bkPkPmwCaU0/transcript.md) · [visuals](bkPkPmwCaU0/visuals.md) |
+| 2026-12-02 | Ticker Symbol: YOU | [Top 3 Stocks I'm Doubling Down On Before 2027](https://www.youtube.com/watch?v=Ces1V7Bw6TA) | — | — | [transcript](Ces1V7Bw6TA/transcript.md) · [visuals](Ces1V7Bw6TA/visuals.md) |
+| 2026-12-02 | Leila Hormozi | [Give Me 17 Minutes, And I’ll Make ANYONE Respect You As A Leader](https://www.youtube.com/watch?v=ATVKcLpwd_s) | — | — | [transcript](ATVKcLpwd_s/transcript.md) |
 | 2026-12-02 | Invest with Henry | [SOFI: I Won't Say it Again. Buy LEAPs Thursday 9:30am](https://www.youtube.com/watch?v=CtiHRbAtS3s) | — | — | [transcript](CtiHRbAtS3s/transcript.md) |
 | 2026-12-02 | Starter Story | [I Can't Code. My App Makes $15K/Month](https://www.youtube.com/watch?v=u3U65SIEWfg) | — | — | [transcript](u3U65SIEWfg/transcript.md) · [visuals](u3U65SIEWfg/visuals.md) |
 | 2026-12-02 | HealthyGamerGG | [Why Child Stars Fall Apart](https://www.youtube.com/watch?v=qNJAI2PQt5I) | — | — | [transcript](qNJAI2PQt5I/transcript.md) |
