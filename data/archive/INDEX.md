@@ -1,10 +1,12 @@
 # 📚 Library index
 
-12291 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12293 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-03 | David Carbutt | [Elon Just Made A Huge Announcement](https://www.youtube.com/watch?v=0v1o7QTEDOQ) | — | — | [transcript](0v1o7QTEDOQ/transcript.md) |
+| 2026-12-03 | Justin Sung | [Psychology of Verbal Intelligence: How To Articulate Your Thoughts Intelligently](https://www.youtube.com/watch?v=wPF6uxqFXRE) | — | — | [transcript](wPF6uxqFXRE/transcript.md) · [visuals](wPF6uxqFXRE/visuals.md) |
 | 2026-12-03 | David Carbutt | [Internet Breaks w/ NVIDIA CEO Hammered by Congress](https://www.youtube.com/watch?v=ETJb_n_mXiA) | — | — | [transcript](ETJb_n_mXiA/transcript.md) |
 | 2026-12-03 | Riley Brown | [ChatGPT Just Changed ALOT (Here's How I Use The New App)](https://www.youtube.com/watch?v=d9DXwtHdqgw) | — | — | [transcript](d9DXwtHdqgw/transcript.md) · [visuals](d9DXwtHdqgw/visuals.md) |
 | 2026-12-03 | Chris Williamson | [The Brutal Truth About Medieval Warfare - Dan Jones (4K)](https://www.youtube.com/watch?v=G7buIXLXqMU) | — | — | [transcript](G7buIXLXqMU/transcript.md) |
