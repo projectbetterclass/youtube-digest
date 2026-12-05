@@ -1,10 +1,17 @@
 # 📚 Library index
 
-12293 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12300 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-04 | David Carbutt | [Elon Just Revealed His 10X Plan for Tesla](https://www.youtube.com/watch?v=Vj7hJB6hJqE) | — | — | [transcript](Vj7hJB6hJqE/transcript.md) |
+| 2026-12-04 | Riley Brown | [I Finally Figured Out ChatGPT Dots (It’s Scary Good)](https://www.youtube.com/watch?v=djB-2L5STiA) | — | — | [transcript](djB-2L5STiA/transcript.md) · [visuals](djB-2L5STiA/visuals.md) |
+| 2026-12-04 | Aswath Damodaran | [Teaching in the AI Age: My Spring 2027 Class Offerings!](https://www.youtube.com/watch?v=NrpMuK54RbA) | — | — | [transcript](NrpMuK54RbA/transcript.md) |
+| 2026-12-04 | Chris Williamson | [“I Hate Writing” - Red Rising Author Pierce Brown](https://www.youtube.com/watch?v=x4Id3am53RQ) | — | — | [transcript](x4Id3am53RQ/transcript.md) |
+| 2026-12-04 | Felix & Friends (Goat Academy) | [The AI Crash is the Plan \| Felix Prehn](https://www.youtube.com/watch?v=fUFpU43pHts) | — | — | [transcript](fUFpU43pHts/transcript.md) |
+| 2026-12-04 | Sean Nalewanyj | [Best Biceps Curl Variations (Tier-List)](https://www.youtube.com/shorts/8_UYwoP-xMo) | — | — | [transcript](8_UYwoP-xMo/transcript.md) · Short |
+| 2026-12-04 | David Carbutt | [Elon Musk Just Warned Every AI Company](https://www.youtube.com/watch?v=ZvqyShosNxI) | — | — | [transcript](ZvqyShosNxI/transcript.md) |
 | 2026-12-03 | David Carbutt | [Elon Just Made A Huge Announcement](https://www.youtube.com/watch?v=0v1o7QTEDOQ) | — | — | [transcript](0v1o7QTEDOQ/transcript.md) |
 | 2026-12-03 | Justin Sung | [Psychology of Verbal Intelligence: How To Articulate Your Thoughts Intelligently](https://www.youtube.com/watch?v=wPF6uxqFXRE) | — | — | [transcript](wPF6uxqFXRE/transcript.md) · [visuals](wPF6uxqFXRE/visuals.md) |
 | 2026-12-03 | David Carbutt | [Internet Breaks w/ NVIDIA CEO Hammered by Congress](https://www.youtube.com/watch?v=ETJb_n_mXiA) | — | — | [transcript](ETJb_n_mXiA/transcript.md) |
