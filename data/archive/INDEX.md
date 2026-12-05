@@ -1,10 +1,13 @@
 # 📚 Library index
 
-12300 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12303 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-05 | HealthyGamerGG | [How Trauma Slowly ROTS Your Body](https://www.youtube.com/watch?v=g0pY3wxvE8I) | — | — | [transcript](g0pY3wxvE8I/transcript.md) |
+| 2026-12-05 | Chris Williamson | [Mould Poisoning: The Hidden Killer Destroying Your Health - Ariana Thacker](https://www.youtube.com/watch?v=nAYGcwS4qaY) | — | — | [transcript](nAYGcwS4qaY/transcript.md) |
+| 2026-12-05 | Invest with Henry | [This $1,800 Nvidia Trade Makes $4,000 (Options Leap Trade)](https://www.youtube.com/watch?v=pE0XsA_62PM) | — | — | [transcript](pE0XsA_62PM/transcript.md) |
 | 2026-12-04 | David Carbutt | [Elon Just Revealed His 10X Plan for Tesla](https://www.youtube.com/watch?v=Vj7hJB6hJqE) | — | — | [transcript](Vj7hJB6hJqE/transcript.md) |
 | 2026-12-04 | Riley Brown | [I Finally Figured Out ChatGPT Dots (It’s Scary Good)](https://www.youtube.com/watch?v=djB-2L5STiA) | — | — | [transcript](djB-2L5STiA/transcript.md) · [visuals](djB-2L5STiA/visuals.md) |
 | 2026-12-04 | Aswath Damodaran | [Teaching in the AI Age: My Spring 2027 Class Offerings!](https://www.youtube.com/watch?v=NrpMuK54RbA) | — | — | [transcript](NrpMuK54RbA/transcript.md) |
