@@ -1,10 +1,18 @@
 # 📚 Library index
 
-12306 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12314 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-07 | Chris Raroque | [I FINALLY Built An Android App](https://www.youtube.com/watch?v=fzi4iaoCyx8) | — | — | [transcript](fzi4iaoCyx8/transcript.md) · [visuals](fzi4iaoCyx8/visuals.md) |
+| 2026-12-07 | Invest with Henry | [BUY HEAVY! These 5 Stocks Will Print Millionaires](https://www.youtube.com/watch?v=SSaaEKdAF74) | — | — | [transcript](SSaaEKdAF74/transcript.md) |
+| 2026-12-07 | Greg Isenberg | [How to go viral (without getting lucky)](https://www.youtube.com/watch?v=_EoL9DN3Bx8) | — | — | [transcript](_EoL9DN3Bx8/transcript.md) · [visuals](_EoL9DN3Bx8/visuals.md) |
+| 2026-12-07 | Chris Williamson | [Red Rising: An Excessive Deep Dive With The Author - Pierce Brown](https://www.youtube.com/watch?v=0ah9nj1RX10) | — | — | [transcript](0ah9nj1RX10/transcript.md) |
+| 2026-12-07 | Tom Nash | [A Once in a Lifetime Financial Reset is Coming. (Why Stocks Are Next)](https://www.youtube.com/watch?v=MeGDO-jPz7s) | — | — | [transcript](MeGDO-jPz7s/transcript.md) · [visuals](MeGDO-jPz7s/visuals.md) |
+| 2026-12-07 | Felix & Friends (Goat Academy) | [A Once In A 100 Year Investment Opportunity Just Started (Most Aren’t Ready) \| Felix Prehn](https://www.youtube.com/watch?v=YVIwKLHaQN0) | — | — | [transcript](YVIwKLHaQN0/transcript.md) |
+| 2026-12-07 | David Carbutt | [I Tried to Steal Nvidia's Most Valuable Chip](https://www.youtube.com/watch?v=A9bkJBwqu0M) | — | — | [transcript](A9bkJBwqu0M/transcript.md) |
+| 2026-12-07 | The Diary Of A CEO | [Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Future! \| Dr Tina Seelig](https://www.youtube.com/watch?v=9UfsMYCzwuQ) | — | — | [transcript](9UfsMYCzwuQ/transcript.md) |
 | 2026-12-06 | Alex Hormozi | [Give Me 45 Minutes, and I'll Make You Dangerous at Business](https://www.youtube.com/watch?v=Lrew77330hc) | — | — | [transcript](Lrew77330hc/transcript.md) · [visuals](Lrew77330hc/visuals.md) |
 | 2026-12-06 | Starter Story | [How I Built It: $20K/Month Mobile App](https://www.youtube.com/watch?v=_QlLLz8TbzQ) | — | — | [transcript](_QlLLz8TbzQ/transcript.md) · [visuals](_QlLLz8TbzQ/visuals.md) |
 | 2026-12-06 | Chris Williamson | [The Unimaginable Brutality Of Medieval Warfare](https://www.youtube.com/watch?v=jXHt25NWLPA) | — | — | [transcript](jXHt25NWLPA/transcript.md) |
