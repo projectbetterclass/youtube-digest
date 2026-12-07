@@ -1,10 +1,13 @@
 # 📚 Library index
 
-12303 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12306 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-06 | Alex Hormozi | [Give Me 45 Minutes, and I'll Make You Dangerous at Business](https://www.youtube.com/watch?v=Lrew77330hc) | — | — | [transcript](Lrew77330hc/transcript.md) · [visuals](Lrew77330hc/visuals.md) |
+| 2026-12-06 | Starter Story | [How I Built It: $20K/Month Mobile App](https://www.youtube.com/watch?v=_QlLLz8TbzQ) | — | — | [transcript](_QlLLz8TbzQ/transcript.md) · [visuals](_QlLLz8TbzQ/visuals.md) |
+| 2026-12-06 | Chris Williamson | [The Unimaginable Brutality Of Medieval Warfare](https://www.youtube.com/watch?v=jXHt25NWLPA) | — | — | [transcript](jXHt25NWLPA/transcript.md) |
 | 2026-12-05 | HealthyGamerGG | [How Trauma Slowly ROTS Your Body](https://www.youtube.com/watch?v=g0pY3wxvE8I) | — | — | [transcript](g0pY3wxvE8I/transcript.md) |
 | 2026-12-05 | Chris Williamson | [Mould Poisoning: The Hidden Killer Destroying Your Health - Ariana Thacker](https://www.youtube.com/watch?v=nAYGcwS4qaY) | — | — | [transcript](nAYGcwS4qaY/transcript.md) |
 | 2026-12-05 | Invest with Henry | [This $1,800 Nvidia Trade Makes $4,000 (Options Leap Trade)](https://www.youtube.com/watch?v=pE0XsA_62PM) | — | — | [transcript](pE0XsA_62PM/transcript.md) |
