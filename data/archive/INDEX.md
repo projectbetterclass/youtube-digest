@@ -1,10 +1,18 @@
 # 📚 Library index
 
-12314 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12322 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-08 | Ben Yanes | [Counting Reps Is Overrated](https://www.youtube.com/watch?v=4Gd0C823O2c) | — | — | [transcript](4Gd0C823O2c/transcript.md) |
+| 2026-12-08 | Ben Yanes | [CBUM's Coach Is Confused](https://www.youtube.com/shorts/MHV9gmHQ590) | — | — | [transcript](MHV9gmHQ590/transcript.md) · Short |
+| 2026-12-08 | Chris Williamson | [Was Henry VIII Genuinely Insane? - Fin & Horatio](https://www.youtube.com/watch?v=rRkjWCF6dMg) | — | — | [transcript](rRkjWCF6dMg/transcript.md) |
+| 2026-12-08 | JulienHimself | [He's FAMOUS… But Has Zero Friends](https://www.youtube.com/watch?v=hCvA4Ff9rPE) | — | — | [transcript](hCvA4Ff9rPE/transcript.md) |
+| 2026-12-08 | David Carbutt | [No One Sees What Elon & Palantir Are Building](https://www.youtube.com/watch?v=q-RZ3CxhxaI) | — | — | [transcript](q-RZ3CxhxaI/transcript.md) |
+| 2026-12-08 | HealthyGamerGG | [What Your ADHD Treatment Is Missing](https://www.youtube.com/watch?v=9E7XJieovDM) | — | — | [transcript](9E7XJieovDM/transcript.md) |
+| 2026-12-07 | David Carbutt | [Elon Musk’s Chilling Warning Goes Viral Fast](https://www.youtube.com/watch?v=Wbpkk3uhAj8) | — | — | [transcript](Wbpkk3uhAj8/transcript.md) |
+| 2026-12-07 | Riley Brown | [I Solved the Biggest Problem With AI Agents...](https://www.youtube.com/watch?v=cj1KIJu9-LI) | — | — | [transcript](cj1KIJu9-LI/transcript.md) · [visuals](cj1KIJu9-LI/visuals.md) |
 | 2026-12-07 | Chris Raroque | [I FINALLY Built An Android App](https://www.youtube.com/watch?v=fzi4iaoCyx8) | — | — | [transcript](fzi4iaoCyx8/transcript.md) · [visuals](fzi4iaoCyx8/visuals.md) |
 | 2026-12-07 | Invest with Henry | [BUY HEAVY! These 5 Stocks Will Print Millionaires](https://www.youtube.com/watch?v=SSaaEKdAF74) | — | — | [transcript](SSaaEKdAF74/transcript.md) |
 | 2026-12-07 | Greg Isenberg | [How to go viral (without getting lucky)](https://www.youtube.com/watch?v=_EoL9DN3Bx8) | — | — | [transcript](_EoL9DN3Bx8/transcript.md) · [visuals](_EoL9DN3Bx8/visuals.md) |
