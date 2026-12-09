@@ -1,10 +1,17 @@
 # 📚 Library index
 
-12323 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12330 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-09 | Starter Story | [How I Built It: $45K/month AI Micro-SaaS](https://www.youtube.com/watch?v=orF-zpB9eTI) | — | — | [transcript](orF-zpB9eTI/transcript.md) · [visuals](orF-zpB9eTI/visuals.md) |
+| 2026-12-09 | Chris Williamson | [Hitting Puberty Late Is Hilarious For Everyone (except you) - Mike Rice](https://www.youtube.com/watch?v=PbLxJfyWtRk) | — | — | [transcript](PbLxJfyWtRk/transcript.md) |
+| 2026-12-09 | HealthyGamerGG | [Dr. K Answers Your Toughest Mental Health Questions](https://www.youtube.com/watch?v=GvEfH2UAo44) | — | — | [transcript](GvEfH2UAo44/transcript.md) |
+| 2026-12-09 | Sean Nalewanyj | [Killer Upper Body Workout (Hack Squat Edition)](https://www.youtube.com/shorts/RoYGF_yyIi4) | — | — | [transcript](RoYGF_yyIi4/transcript.md) · Short |
+| 2026-12-09 | Felix & Friends (Goat Academy) | [Why the Santa Rally WILL Start on THIS Date \| Felix Prehn](https://www.youtube.com/watch?v=iA2pJVta-S0) | — | — | [transcript](iA2pJVta-S0/transcript.md) |
+| 2026-12-09 | David Carbutt | [Lewis Hamilton Stuns Elon Musk](https://www.youtube.com/watch?v=97bbNjzRfyw) | — | — | [transcript](97bbNjzRfyw/transcript.md) |
+| 2026-12-09 | The Diary Of A CEO | [Tyson Fury & Anthony Joshua: The Unfiltered Sit-Down They Thought Would Never Happen!](https://www.youtube.com/watch?v=GfzOnhAAk48) | — | — | [transcript](GfzOnhAAk48/transcript.md) |
 | 2026-12-08 | Riley Brown | [He Spent $1M Testing Video & Image Models (Here’s What Wins)](https://www.youtube.com/watch?v=Gx6o1LyyjQo) | — | — | [transcript](Gx6o1LyyjQo/transcript.md) · [visuals](Gx6o1LyyjQo/visuals.md) |
 | 2026-12-08 | Ben Yanes | [Counting Reps Is Overrated](https://www.youtube.com/watch?v=4Gd0C823O2c) | — | — | [transcript](4Gd0C823O2c/transcript.md) |
 | 2026-12-08 | Ben Yanes | [CBUM's Coach Is Confused](https://www.youtube.com/shorts/MHV9gmHQ590) | — | — | [transcript](MHV9gmHQ590/transcript.md) · Short |
