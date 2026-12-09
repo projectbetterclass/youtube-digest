@@ -1,10 +1,11 @@
 # 📚 Library index
 
-12322 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12323 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-08 | Riley Brown | [He Spent $1M Testing Video & Image Models (Here’s What Wins)](https://www.youtube.com/watch?v=Gx6o1LyyjQo) | — | — | [transcript](Gx6o1LyyjQo/transcript.md) · [visuals](Gx6o1LyyjQo/visuals.md) |
 | 2026-12-08 | Ben Yanes | [Counting Reps Is Overrated](https://www.youtube.com/watch?v=4Gd0C823O2c) | — | — | [transcript](4Gd0C823O2c/transcript.md) |
 | 2026-12-08 | Ben Yanes | [CBUM's Coach Is Confused](https://www.youtube.com/shorts/MHV9gmHQ590) | — | — | [transcript](MHV9gmHQ590/transcript.md) · Short |
 | 2026-12-08 | Chris Williamson | [Was Henry VIII Genuinely Insane? - Fin & Horatio](https://www.youtube.com/watch?v=rRkjWCF6dMg) | — | — | [transcript](rRkjWCF6dMg/transcript.md) |
