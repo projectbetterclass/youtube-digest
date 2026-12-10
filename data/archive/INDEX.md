@@ -1,10 +1,14 @@
 # 📚 Library index
 
-12330 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12334 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-10 | Big A | [He Made The Right Choice](https://www.youtube.com/watch?v=J9vK9IUZXno) | — | — | [transcript](J9vK9IUZXno/transcript.md) |
+| 2026-12-09 | Greg Isenberg | [Build a 1-Person Business with AI Agents](https://www.youtube.com/watch?v=oYPrhYiPaMY) | — | — | [transcript](oYPrhYiPaMY/transcript.md) · [visuals](oYPrhYiPaMY/visuals.md) |
+| 2026-12-09 | Riley Brown | [Gemini 4 Neon Changed His Company in a Week](https://www.youtube.com/watch?v=VwKJVavqmqA) | — | — | [transcript](VwKJVavqmqA/transcript.md) · [visuals](VwKJVavqmqA/visuals.md) |
+| 2026-12-09 | Ticker Symbol: YOU | [I'm Doubling Down On These Stocks Before 2027](https://www.youtube.com/watch?v=igFvNYGXClg) | — | — | [transcript](igFvNYGXClg/transcript.md) · [visuals](igFvNYGXClg/visuals.md) |
 | 2026-12-09 | Starter Story | [How I Built It: $45K/month AI Micro-SaaS](https://www.youtube.com/watch?v=orF-zpB9eTI) | — | — | [transcript](orF-zpB9eTI/transcript.md) · [visuals](orF-zpB9eTI/visuals.md) |
 | 2026-12-09 | Chris Williamson | [Hitting Puberty Late Is Hilarious For Everyone (except you) - Mike Rice](https://www.youtube.com/watch?v=PbLxJfyWtRk) | — | — | [transcript](PbLxJfyWtRk/transcript.md) |
 | 2026-12-09 | HealthyGamerGG | [Dr. K Answers Your Toughest Mental Health Questions](https://www.youtube.com/watch?v=GvEfH2UAo44) | — | — | [transcript](GvEfH2UAo44/transcript.md) |
