@@ -1,10 +1,17 @@
 # 📚 Library index
 
-12334 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12341 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-11 | Big A | [They Kicked Him Out](https://www.youtube.com/watch?v=Qk86_4ElY2Q) | — | — | [transcript](Qk86_4ElY2Q/transcript.md) |
+| 2026-12-11 | David Carbutt | [20 Million Views in 24 Hours: Why This Robot Clip Matters](https://www.youtube.com/watch?v=stv5fo6SU2E) | — | — | [transcript](stv5fo6SU2E/transcript.md) |
+| 2026-12-10 | David Carbutt | [OpenAI Just Made a Shocking Deal With SpaceX](https://www.youtube.com/watch?v=p2-L8EQNo4g) | — | — | [transcript](p2-L8EQNo4g/transcript.md) |
+| 2026-12-10 | Riley Brown | [I Got Claude, Codex, and Gemini to Work Together](https://www.youtube.com/watch?v=-5qp6Z8sEGM) | — | — | [transcript](-5qp6Z8sEGM/transcript.md) |
+| 2026-12-10 | Chris Williamson | [You’re Running Out Of Time To Figure Out Your Life - Dr Meg Jay](https://www.youtube.com/watch?v=awBialpvOKk) | — | — | [transcript](awBialpvOKk/transcript.md) |
+| 2026-12-10 | Sean Nalewanyj | [Leg day shouldn't feel like torture](https://www.youtube.com/shorts/pYc8c0nXwaE) | — | — | [transcript](pYc8c0nXwaE/transcript.md) · Short |
+| 2026-12-10 | David Carbutt | [Chamath's Chilling NVIDIA Warning Goes Viral](https://www.youtube.com/watch?v=3qSQgUpqdpc) | — | — | [transcript](3qSQgUpqdpc/transcript.md) |
 | 2026-12-10 | Big A | [He Made The Right Choice](https://www.youtube.com/watch?v=J9vK9IUZXno) | — | — | [transcript](J9vK9IUZXno/transcript.md) |
 | 2026-12-09 | Greg Isenberg | [Build a 1-Person Business with AI Agents](https://www.youtube.com/watch?v=oYPrhYiPaMY) | — | — | [transcript](oYPrhYiPaMY/transcript.md) · [visuals](oYPrhYiPaMY/visuals.md) |
 | 2026-12-09 | Riley Brown | [Gemini 4 Neon Changed His Company in a Week](https://www.youtube.com/watch?v=VwKJVavqmqA) | — | — | [transcript](VwKJVavqmqA/transcript.md) · [visuals](VwKJVavqmqA/visuals.md) |
