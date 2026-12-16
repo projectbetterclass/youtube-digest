@@ -1,10 +1,54 @@
 # 📚 Library index
 
-12341 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12385 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-16 | Ben Yanes | [The Secret to Lifting, Explained in 7 Minutes](https://www.youtube.com/watch?v=1LRXJHQZbSs) | — | — | [transcript](1LRXJHQZbSs/transcript.md) |
+| 2026-12-16 | Starter Story | [My SaaS Makes $150K MRR: Here's My Exact Playbook](https://www.youtube.com/watch?v=E79gCAIYC0E) | — | — | [transcript](E79gCAIYC0E/transcript.md) |
+| 2026-12-16 | Leila Hormozi | [The Success Mindset That Separates $1M Founders From $100M Founders](https://www.youtube.com/watch?v=vJtHtWhB8uw) | — | — | [transcript](vJtHtWhB8uw/transcript.md) |
+| 2026-12-16 | Chris Williamson | [The Insane Psychology Of “Porn Hoarding”](https://www.youtube.com/watch?v=JDn3A8Sr5-c) | — | — | [transcript](JDn3A8Sr5-c/transcript.md) |
+| 2026-12-16 | HealthyGamerGG | [How Every Mental Disorder ACTUALLY Affects Your Relationship](https://www.youtube.com/watch?v=fVvql_P5WlM) | — | — | [transcript](fVvql_P5WlM/transcript.md) |
+| 2026-12-16 | David Carbutt | [Google Just Found the One Crack in Nvidia's AI Moat](https://www.youtube.com/watch?v=zDZWt8UxX8Y) | — | — | [transcript](zDZWt8UxX8Y/transcript.md) |
+| 2026-12-16 | Felix & Friends (Goat Academy) | [What The Dollar And Gold Did After The Last Two Crashes](https://www.youtube.com/watch?v=kc9u2AM-BZo) | — | — | [transcript](kc9u2AM-BZo/transcript.md) |
+| 2026-12-16 | Greg Isenberg | [14 Days of Skydive in 18 Minutes (VERDICT)](https://www.youtube.com/watch?v=7H-_TUMqiQA) | — | — | [transcript](7H-_TUMqiQA/transcript.md) |
+| 2026-12-15 | David Carbutt | [NVIDIA’s 6-Year-Old Chip Is a Problem for the AI Bubble Theory](https://www.youtube.com/watch?v=L-6wRUFZ5Tc) | — | — | [transcript](L-6wRUFZ5Tc/transcript.md) |
+| 2026-12-15 | Chris Williamson | [“Matt Dinniman Is A Social Terrorist” - Pierce Brown](https://www.youtube.com/watch?v=zL5OFdZh6Fo) | — | — | [transcript](zL5OFdZh6Fo/transcript.md) |
+| 2026-12-15 | Sean Nalewanyj | [Full Range Of Motion Is Overrated](https://www.youtube.com/shorts/6PeCdUa-8F0) | — | — | [transcript](6PeCdUa-8F0/transcript.md) · Short |
+| 2026-12-15 | David Carbutt | [Zuckerberg Paid $14B for a 28-Year-Old. Now He's Warning Us.](https://www.youtube.com/watch?v=1deSuM24tvM) | — | — | [transcript](1deSuM24tvM/transcript.md) |
+| 2026-12-15 | Big A | [Chipotle Made Everyone Mad](https://www.youtube.com/watch?v=6vVOZSrX2zs) | — | — | [transcript](6vVOZSrX2zs/transcript.md) |
+| 2026-12-15 | David Carbutt | [Can SpaceX Really Launch a Starship Every 48 Minutes?](https://www.youtube.com/watch?v=Ta8PXNykP24) | — | — | [transcript](Ta8PXNykP24/transcript.md) |
+| 2026-12-14 | Invest with Henry | [Watch This Before You Place Another Trade](https://www.youtube.com/watch?v=V7CnNz5gL3I) | — | — | [transcript](V7CnNz5gL3I/transcript.md) |
+| 2026-12-14 | David Carbutt | [Elon Musk Has One Answer to America’s $40 Trillion Debt](https://www.youtube.com/watch?v=YOumyXHtrnA) | — | — | [transcript](YOumyXHtrnA/transcript.md) |
+| 2026-12-14 | Ticker Symbol: YOU | [I'm Taking Profits To Buy These Stocks Before 2027](https://www.youtube.com/watch?v=UQQyANuvIm0) | — | — | [transcript](UQQyANuvIm0/transcript.md) |
+| 2026-12-14 | Greg Isenberg | [Start 1 Person AI Agency in 2027 ($100k/mo+)](https://www.youtube.com/watch?v=-TKvXpmISKE) | — | — | [transcript](-TKvXpmISKE/transcript.md) |
+| 2026-12-14 | David Carbutt | [Could 5 AI Drones Have Stopped the LA Wildfires?](https://www.youtube.com/watch?v=YNEoi1flHXE) | — | — | [transcript](YNEoi1flHXE/transcript.md) |
+| 2026-12-14 | Chris Williamson | [Why Young Men Are Turning Against Society - Dr Andrew Thomas & George TinMen](https://www.youtube.com/watch?v=ZOz62hcZ_qA) | — | — | [transcript](ZOz62hcZ_qA/transcript.md) |
+| 2026-12-14 | HealthyGamerGG | [Why Some People Have No Inner Voice (Jason From GTA 6)](https://www.youtube.com/watch?v=_Hy65TXf7rI) | — | — | [transcript](_Hy65TXf7rI/transcript.md) |
+| 2026-12-14 | Felix & Friends (Goat Academy) | [84 Million Accounts FROZEN Overnight — Gold is Next \| Felix Prehn](https://www.youtube.com/watch?v=fUAo8yyb0rs) | — | — | [transcript](fUAo8yyb0rs/transcript.md) |
+| 2026-12-14 | Alex Hormozi | [Business Isn't Hard. It's Misunderstood.](https://www.youtube.com/watch?v=tHSsOquoU5U) | — | — | [transcript](tHSsOquoU5U/transcript.md) |
+| 2026-12-14 | Vinh Giang | [The One Habit That Fixes Most Speaking Problems](https://www.youtube.com/watch?v=45ajSk2Nunk) | — | — | [transcript](45ajSk2Nunk/transcript.md) |
+| 2026-12-14 | The Diary Of A CEO | [No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! \| Dr Jeremiah Johnston](https://www.youtube.com/watch?v=12IVOM1pccw) | — | — | [transcript](12IVOM1pccw/transcript.md) |
+| 2026-12-13 | Invest with Henry | [This $2,200 Nvidia Trade Makes $6,000 (Options Leap Trade)](https://www.youtube.com/watch?v=KLh6BePiBCQ) | — | — | [transcript](KLh6BePiBCQ/transcript.md) |
+| 2026-12-13 | David Carbutt | [4 AI CEOs Just Said the Same Thing](https://www.youtube.com/watch?v=Ndb7r26aG0o) | — | — | [transcript](Ndb7r26aG0o/transcript.md) |
+| 2026-12-13 | Starter Story | [How I Built 5 Tiny Apps ($12K/Month)](https://www.youtube.com/watch?v=GLy02ZFyDKU) | — | — | [transcript](GLy02ZFyDKU/transcript.md) |
+| 2026-12-13 | Chris Williamson | [Sylvester Stallone Opens Up About Arnold Schwarzenegger](https://www.youtube.com/watch?v=Hb0jU-dSWIQ) | — | — | [transcript](Hb0jU-dSWIQ/transcript.md) |
+| 2026-12-13 | JulienHimself | [You're Not "Independent", You're ALONE](https://www.youtube.com/watch?v=vXzV5jIgBL8) | — | — | [transcript](vXzV5jIgBL8/transcript.md) |
+| 2026-12-13 | David Carbutt | [Elon Musk's 1,000X AI Prediction Just Went Viral](https://www.youtube.com/watch?v=oqia0rI5QdY) | — | — | [transcript](oqia0rI5QdY/transcript.md) |
+| 2026-12-13 | New Money | [Warren Buffett Mattered More Than You Think.](https://www.youtube.com/watch?v=Kv9me8-OwH4) | — | — | [transcript](Kv9me8-OwH4/transcript.md) |
+| 2026-12-13 | David Carbutt | [Jeff Bezos Just Went All-In Against SpaceX](https://www.youtube.com/watch?v=Eq2F0dVdhRs) | — | — | [transcript](Eq2F0dVdhRs/transcript.md) |
+| 2026-12-12 | HealthyGamerGG | [Why Psychopathy Gets Missed In Women (Lucia From GTA6)](https://www.youtube.com/watch?v=n12o7dL2TAA) | — | — | [transcript](n12o7dL2TAA/transcript.md) |
+| 2026-12-12 | Chris Williamson | [Why Ambitious Men Struggle To Find Love - Riley Green (live performance)](https://www.youtube.com/watch?v=mVD4DCDh-hU) | — | — | [transcript](mVD4DCDh-hU/transcript.md) |
+| 2026-12-12 | Invest with Henry | [Buy LEAPS on This Stock ASAP (Insane Profit Coming!)](https://www.youtube.com/watch?v=M22_WiOpTis) | — | — | [transcript](M22_WiOpTis/transcript.md) |
+| 2026-12-12 | David Carbutt | [Alex Karp Warned America. Here's Elon's Plan](https://www.youtube.com/watch?v=UDjM-0M0E_w) | — | — | [transcript](UDjM-0M0E_w/transcript.md) |
+| 2026-12-12 | Riley Brown | [I Spent 100 Hours Using GPT-6.3 Astra (This is AGI)](https://www.youtube.com/watch?v=-V4VI0UIfO0) | — | — | [transcript](-V4VI0UIfO0/transcript.md) |
+| 2026-12-12 | Greg Isenberg | [GPT-6.3 Astra is Unbelievable](https://www.youtube.com/watch?v=Y5j_E1g_5r8) | — | — | [transcript](Y5j_E1g_5r8/transcript.md) |
+| 2026-12-11 | Tom Nash | [The UNTHINKABLE is About to Happen to Stocks (Emergency Update)](https://www.youtube.com/watch?v=vnmaIjwdS40) | — | — | [transcript](vnmaIjwdS40/transcript.md) |
+| 2026-12-11 | Ben Yanes | [My Favorite Rear Delt Exercise EVER](https://www.youtube.com/watch?v=Ud6WrrDzf08) | — | — | [transcript](Ud6WrrDzf08/transcript.md) |
+| 2026-12-11 | Felix & Friends (Goat Academy) | [The 2018 Nightmare RESET is Back \| Felix Prehn](https://www.youtube.com/watch?v=bIkqBSh6sjA) | — | — | [transcript](bIkqBSh6sjA/transcript.md) |
+| 2026-12-11 | David Carbutt | [Elon Musk Just Responded to the Anthropic Rumors](https://www.youtube.com/watch?v=8hFHfN13Iz0) | — | — | [transcript](8hFHfN13Iz0/transcript.md) |
+| 2026-12-11 | Justin Sung | [How to make 2027 the year you actually hit your goals](https://www.youtube.com/watch?v=3xjTfXQUHxQ) | — | — | [transcript](3xjTfXQUHxQ/transcript.md) |
 | 2026-12-11 | Big A | [They Kicked Him Out](https://www.youtube.com/watch?v=Qk86_4ElY2Q) | — | — | [transcript](Qk86_4ElY2Q/transcript.md) |
 | 2026-12-11 | David Carbutt | [20 Million Views in 24 Hours: Why This Robot Clip Matters](https://www.youtube.com/watch?v=stv5fo6SU2E) | — | — | [transcript](stv5fo6SU2E/transcript.md) |
 | 2026-12-10 | David Carbutt | [OpenAI Just Made a Shocking Deal With SpaceX](https://www.youtube.com/watch?v=p2-L8EQNo4g) | — | — | [transcript](p2-L8EQNo4g/transcript.md) |

@@ -122,6 +122,16 @@
       "error": "",
       "slides": 2
     },
+    "-TKvXpmISKE": {
+      "at": "2026-12-16T20:20:36.587851+00:00",
+      "error": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Ci62SGznMxCn3nsuumwYW'}",
+      "slides": 0
+    },
+    "-V4VI0UIfO0": {
+      "at": "2026-12-16T20:28:19.968900+00:00",
+      "error": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Ci632S7vLi9j46befNdnp'}",
+      "slides": 0
+    },
     "-XVi8_9FbWQ": {
       "at": "2026-10-06T16:38:18.556900+00:00",
       "error": "",
@@ -1357,6 +1367,11 @@
       "error": "",
       "slides": 11
     },
+    "7H-_TUMqiQA": {
+      "at": "2026-12-16T20:15:42.170415+00:00",
+      "error": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Ci624aFW2G9dhcjdVMzDN'}",
+      "slides": 0
+    },
     "7JJtTcGhmo4": {
       "at": "2026-10-06T21:44:45.734241+00:00",
       "error": "",
@@ -2422,6 +2437,11 @@
       "error": "",
       "slides": 9
     },
+    "E79gCAIYC0E": {
+      "at": "2026-12-16T20:14:38.757726+00:00",
+      "error": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Ci61yu8fgcRspbxEcwpk7'}",
+      "slides": 0
+    },
     "E86akB3DfBE": {
       "at": "2026-10-06T16:53:41.758782+00:00",
       "error": "",
@@ -2711,6 +2731,11 @@
       "at": "2026-09-21T19:12:06.934765+00:00",
       "error": "",
       "slides": 9
+    },
+    "GLy02ZFyDKU": {
+      "at": "2026-12-16T20:25:06.225664+00:00",
+      "error": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Ci62n9nmTrB1PNqBAebdT'}",
+      "slides": 0
     },
     "GOCgrxc2LwA": {
       "at": "2026-10-06T22:50:13.461589+00:00",
@@ -3376,6 +3401,11 @@
       "at": "2026-10-06T23:30:33.091511+00:00",
       "error": "",
       "slides": 7
+    },
+    "Kv9me8-OwH4": {
+      "at": "2026-12-16T20:26:38.277592+00:00",
+      "error": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Ci62twM73AMobRF7Vp42o'}",
+      "slides": 0
     },
     "KzYfh-9hKmc": {
       "at": "2026-10-06T23:36:03.213454+00:00",
@@ -4827,6 +4857,11 @@
       "error": "",
       "slides": 0
     },
+    "UQQyANuvIm0": {
+      "at": "2026-12-16T20:17:08.167442+00:00",
+      "error": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Ci62Auv76Rbvqvwx7b82P'}",
+      "slides": 0
+    },
     "UStDJ2dUobc": {
       "at": "2026-10-07T00:49:17.617189+00:00",
       "error": "",
@@ -5396,6 +5431,11 @@
       "at": "2026-10-07T01:14:41.849102+00:00",
       "error": "",
       "slides": 12
+    },
+    "Y5j_E1g_5r8": {
+      "at": "2026-12-16T20:29:46.625518+00:00",
+      "error": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Ci638peQpAy9ERKR9tcbg'}",
+      "slides": 0
     },
     "Y7zBN2rc1ak": {
       "at": "2026-10-07T01:14:50.179887+00:00",
@@ -9087,6 +9127,11 @@
       "error": "",
       "slides": 11
     },
+    "tHSsOquoU5U": {
+      "at": "2026-12-16T20:23:59.090559+00:00",
+      "error": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Ci62hCnwmbuSsVhbuSvmj'}",
+      "slides": 0
+    },
     "tI8b26_S7pw": {
       "at": "2026-10-07T15:32:05.400126+00:00",
       "error": "",
@@ -9506,6 +9551,11 @@
       "at": "2026-10-07T15:43:29.546866+00:00",
       "error": "",
       "slides": 13
+    },
+    "vnmaIjwdS40": {
+      "at": "2026-12-16T20:31:00.265537+00:00",
+      "error": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Ci63EFTYrffZkcz9FunG8'}",
+      "slides": 0
     },
     "vs82xjE9Obk": {
       "at": "2026-10-08T08:01:40.187519+00:00",
