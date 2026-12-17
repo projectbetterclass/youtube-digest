@@ -6987,6 +6987,11 @@
       "error": "",
       "slides": 5
     },
+    "g7f1PLyEF-E": {
+      "at": "2026-12-17T20:05:14.255091+00:00",
+      "error": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Ci7u5DDwDsihDXsga9jju'}",
+      "slides": 0
+    },
     "gAWS3mDpP3E": {
       "at": "2026-10-07T17:33:47.698249+00:00",
       "error": "",

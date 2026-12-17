@@ -1,10 +1,15 @@
 # 📚 Library index
 
-12388 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12393 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-17 | Tom Nash | [A Once in a 100 Year Investment Opportunity Just Started (What I'm Buying)](https://www.youtube.com/watch?v=g7f1PLyEF-E) | — | — | [transcript](g7f1PLyEF-E/transcript.md) |
+| 2026-12-17 | Chris Williamson | [“I Spent 80 Years at War With Myself” - Sylvester Stallone](https://www.youtube.com/watch?v=3DJrWfBP6vM) | — | — | [transcript](3DJrWfBP6vM/transcript.md) |
+| 2026-12-17 | Sean Nalewanyj | [Jeff Nippard Trains Arms Every Day For 30 Days](https://www.youtube.com/shorts/HYbhvQqb1wM) | — | — | [transcript](HYbhvQqb1wM/transcript.md) · Short |
+| 2026-12-17 | David Carbutt | [US States Drop a Bombshell on SpaceX & OpenAI](https://www.youtube.com/watch?v=ncmfHm7EVsU) | — | — | [transcript](ncmfHm7EVsU/transcript.md) |
+| 2026-12-17 | The Diary Of A CEO | [This 1 Hidden Part Of Your Brain Is The Reason You'll FAIL Your New Year's Goals! \| Joe Hudson](https://www.youtube.com/watch?v=mdYvVIWqg_8) | — | — | [transcript](mdYvVIWqg_8/transcript.md) |
 | 2026-12-17 | Big A | [This Needs To Happen Now](https://www.youtube.com/watch?v=pkA_nGZegRc) | — | — | [transcript](pkA_nGZegRc/transcript.md) |
 | 2026-12-16 | Greg Isenberg | [Self-Running AI Businesses Are Here with Grok Bot](https://www.youtube.com/watch?v=14dHmsTnBpk) | — | — | [transcript](14dHmsTnBpk/transcript.md) |
 | 2026-12-16 | David Carbutt | [SpaceX, Palantir & Anduril Make the Bet of a LIFETIME](https://www.youtube.com/watch?v=tR7U1VLlJ6A) | — | — | [transcript](tR7U1VLlJ6A/transcript.md) |
