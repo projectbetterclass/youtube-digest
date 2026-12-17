@@ -417,6 +417,11 @@
       "error": "",
       "slides": 5
     },
+    "14dHmsTnBpk": {
+      "at": "2026-12-17T08:04:16.480690+00:00",
+      "error": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Ci6x6VDje5YWmPFacwRKc'}",
+      "slides": 0
+    },
     "14oLy8WJEYY": {
       "at": "2026-10-06T19:56:54.106240+00:00",
       "error": "",
@@ -846,6 +851,11 @@
       "at": "2026-10-06T20:41:23.739473+00:00",
       "error": "",
       "slides": 5
+    },
+    "3xjTfXQUHxQ": {
+      "at": "2026-12-17T08:05:25.063206+00:00",
+      "error": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Ci6xBYSLexbAhuTes7Dsd'}",
+      "slides": 0
     },
     "41M5G21vALE": {
       "at": "2026-11-12T06:32:48.978499+00:00",

@@ -1,10 +1,13 @@
 # 📚 Library index
 
-12385 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12388 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-17 | Big A | [This Needs To Happen Now](https://www.youtube.com/watch?v=pkA_nGZegRc) | — | — | [transcript](pkA_nGZegRc/transcript.md) |
+| 2026-12-16 | Greg Isenberg | [Self-Running AI Businesses Are Here with Grok Bot](https://www.youtube.com/watch?v=14dHmsTnBpk) | — | — | [transcript](14dHmsTnBpk/transcript.md) |
+| 2026-12-16 | David Carbutt | [SpaceX, Palantir & Anduril Make the Bet of a LIFETIME](https://www.youtube.com/watch?v=tR7U1VLlJ6A) | — | — | [transcript](tR7U1VLlJ6A/transcript.md) |
 | 2026-12-16 | Ben Yanes | [The Secret to Lifting, Explained in 7 Minutes](https://www.youtube.com/watch?v=1LRXJHQZbSs) | — | — | [transcript](1LRXJHQZbSs/transcript.md) |
 | 2026-12-16 | Starter Story | [My SaaS Makes $150K MRR: Here's My Exact Playbook](https://www.youtube.com/watch?v=E79gCAIYC0E) | — | — | [transcript](E79gCAIYC0E/transcript.md) |
 | 2026-12-16 | Leila Hormozi | [The Success Mindset That Separates $1M Founders From $100M Founders](https://www.youtube.com/watch?v=vJtHtWhB8uw) | — | — | [transcript](vJtHtWhB8uw/transcript.md) |
@@ -38,8 +41,8 @@ Each transcript link points to the full text under this folder.
 | 2026-12-13 | David Carbutt | [Elon Musk's 1,000X AI Prediction Just Went Viral](https://www.youtube.com/watch?v=oqia0rI5QdY) | — | — | [transcript](oqia0rI5QdY/transcript.md) |
 | 2026-12-13 | New Money | [Warren Buffett Mattered More Than You Think.](https://www.youtube.com/watch?v=Kv9me8-OwH4) | — | — | [transcript](Kv9me8-OwH4/transcript.md) |
 | 2026-12-13 | David Carbutt | [Jeff Bezos Just Went All-In Against SpaceX](https://www.youtube.com/watch?v=Eq2F0dVdhRs) | — | — | [transcript](Eq2F0dVdhRs/transcript.md) |
-| 2026-12-12 | HealthyGamerGG | [Why Psychopathy Gets Missed In Women (Lucia From GTA6)](https://www.youtube.com/watch?v=n12o7dL2TAA) | — | — | [transcript](n12o7dL2TAA/transcript.md) |
 | 2026-12-12 | Chris Williamson | [Why Ambitious Men Struggle To Find Love - Riley Green (live performance)](https://www.youtube.com/watch?v=mVD4DCDh-hU) | — | — | [transcript](mVD4DCDh-hU/transcript.md) |
+| 2026-12-12 | HealthyGamerGG | [Why Psychopathy Gets Missed In Women (Lucia From GTA6)](https://www.youtube.com/watch?v=n12o7dL2TAA) | — | — | [transcript](n12o7dL2TAA/transcript.md) |
 | 2026-12-12 | Invest with Henry | [Buy LEAPS on This Stock ASAP (Insane Profit Coming!)](https://www.youtube.com/watch?v=M22_WiOpTis) | — | — | [transcript](M22_WiOpTis/transcript.md) |
 | 2026-12-12 | David Carbutt | [Alex Karp Warned America. Here's Elon's Plan](https://www.youtube.com/watch?v=UDjM-0M0E_w) | — | — | [transcript](UDjM-0M0E_w/transcript.md) |
 | 2026-12-12 | Riley Brown | [I Spent 100 Hours Using GPT-6.3 Astra (This is AGI)](https://www.youtube.com/watch?v=-V4VI0UIfO0) | — | — | [transcript](-V4VI0UIfO0/transcript.md) |
