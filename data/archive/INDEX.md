@@ -1,10 +1,14 @@
 # 📚 Library index
 
-12393 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12397 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-18 | Justin Sung | [I Taught CEOs to Learn Faster for 15 Years. Here's What I Learned.](https://www.youtube.com/watch?v=ZAn1lGNGjFw) | — | — | [transcript](ZAn1lGNGjFw/transcript.md) |
+| 2026-12-17 | Riley Brown | [GPT-6.3 Astra Is the Best Video Editor EVER](https://www.youtube.com/watch?v=uKhoC9S5zMs) | — | — | [transcript](uKhoC9S5zMs/transcript.md) |
+| 2026-12-17 | Big A | [The Walls Are Closing In](https://www.youtube.com/watch?v=9pr3iQuP7dI) | — | — | [transcript](9pr3iQuP7dI/transcript.md) |
+| 2026-12-17 | David Carbutt | [Cathie Wood Just Sold...](https://www.youtube.com/watch?v=xD--FrV1MGQ) | — | — | [transcript](xD--FrV1MGQ/transcript.md) |
 | 2026-12-17 | Tom Nash | [A Once in a 100 Year Investment Opportunity Just Started (What I'm Buying)](https://www.youtube.com/watch?v=g7f1PLyEF-E) | — | — | [transcript](g7f1PLyEF-E/transcript.md) |
 | 2026-12-17 | Chris Williamson | [“I Spent 80 Years at War With Myself” - Sylvester Stallone](https://www.youtube.com/watch?v=3DJrWfBP6vM) | — | — | [transcript](3DJrWfBP6vM/transcript.md) |
 | 2026-12-17 | Sean Nalewanyj | [Jeff Nippard Trains Arms Every Day For 30 Days](https://www.youtube.com/shorts/HYbhvQqb1wM) | — | — | [transcript](HYbhvQqb1wM/transcript.md) · Short |
