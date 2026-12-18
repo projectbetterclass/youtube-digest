@@ -1,10 +1,13 @@
 # 📚 Library index
 
-12397 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12400 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-18 | Chris Williamson | [Is School Making Boys More Misogynistic?](https://www.youtube.com/watch?v=bm6toRsbFfc) | — | — | [transcript](bm6toRsbFfc/transcript.md) |
+| 2026-12-18 | Felix & Friends (Goat Academy) | [When will the market rebound? (PLEASE WATCH)](https://www.youtube.com/watch?v=mxEOjPhDIQA) | — | — | [transcript](mxEOjPhDIQA/transcript.md) |
+| 2026-12-18 | David Carbutt | [Alex Karp on NVIDIA: Nobody's Ready for What Jensen's Building](https://www.youtube.com/watch?v=hfFvRZifKlc) | — | — | [transcript](hfFvRZifKlc/transcript.md) |
 | 2026-12-18 | Justin Sung | [I Taught CEOs to Learn Faster for 15 Years. Here's What I Learned.](https://www.youtube.com/watch?v=ZAn1lGNGjFw) | — | — | [transcript](ZAn1lGNGjFw/transcript.md) |
 | 2026-12-17 | Riley Brown | [GPT-6.3 Astra Is the Best Video Editor EVER](https://www.youtube.com/watch?v=uKhoC9S5zMs) | — | — | [transcript](uKhoC9S5zMs/transcript.md) |
 | 2026-12-17 | Big A | [The Walls Are Closing In](https://www.youtube.com/watch?v=9pr3iQuP7dI) | — | — | [transcript](9pr3iQuP7dI/transcript.md) |
