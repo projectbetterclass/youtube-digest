@@ -6377,6 +6377,11 @@
       "error": "",
       "slides": 11
     },
+    "d-M1mV0rUmc": {
+      "at": "2026-12-19T09:47:14.670896+00:00",
+      "error": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiAsZkfM6YufHeXLYADat'}",
+      "slides": 0
+    },
     "d04KMZTUBv4": {
       "at": "2026-10-07T17:21:12.443095+00:00",
       "error": "",
