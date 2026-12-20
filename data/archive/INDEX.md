@@ -1,10 +1,17 @@
 # 📚 Library index
 
-12401 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12408 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-20 | Big A | [I Finally Found It](https://www.youtube.com/watch?v=fvGqHu06VCc) | — | — | [transcript](fvGqHu06VCc/transcript.md) |
+| 2026-12-19 | Riley Brown | [AI Is About to Go Insane (6 Predictions for 2027)](https://www.youtube.com/watch?v=Uw8L2R6Mrbo) | — | — | [transcript](Uw8L2R6Mrbo/transcript.md) |
+| 2026-12-19 | Sean Nalewanyj | [What Lean People Understand That Most People Don’t](https://www.youtube.com/shorts/0ZbbHBzazIM) | — | — | [transcript](0ZbbHBzazIM/transcript.md) · Short |
+| 2026-12-19 | David Carbutt | [Elon Musk Stuns Surgeon](https://www.youtube.com/watch?v=YhnqfsxSAOg) | — | — | [transcript](YhnqfsxSAOg/transcript.md) |
+| 2026-12-19 | HealthyGamerGG | [Cyberpsychosis Isn’t Fiction Anymore (Cyberpunk 2077)](https://www.youtube.com/watch?v=bk3kDXwXw_8) | — | — | [transcript](bk3kDXwXw_8/transcript.md) |
+| 2026-12-19 | Chris Williamson | [Everything You Think You Know About Rome Is Wrong - Tom Holland](https://www.youtube.com/watch?v=Vk78JbEVfr4) | — | — | [transcript](Vk78JbEVfr4/transcript.md) |
+| 2026-12-19 | JulienHimself | [You Don't Have Anxiety... (You Have A SECRET)](https://www.youtube.com/watch?v=g1xmrabqx7o) | — | — | [transcript](g1xmrabqx7o/transcript.md) |
 | 2026-12-18 | Greg Isenberg | [Grok Bot is scary good at marketing](https://www.youtube.com/watch?v=d-M1mV0rUmc) | — | — | [transcript](d-M1mV0rUmc/transcript.md) |
 | 2026-12-18 | Chris Williamson | [Is School Making Boys More Misogynistic?](https://www.youtube.com/watch?v=bm6toRsbFfc) | — | — | [transcript](bm6toRsbFfc/transcript.md) |
 | 2026-12-18 | Felix & Friends (Goat Academy) | [When will the market rebound? (PLEASE WATCH)](https://www.youtube.com/watch?v=mxEOjPhDIQA) | — | — | [transcript](mxEOjPhDIQA/transcript.md) |
