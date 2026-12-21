@@ -1,10 +1,16 @@
 # 📚 Library index
 
-12408 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12414 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-20 | Big A | [He Can't Handle It](https://www.youtube.com/watch?v=tzUquakZRZg) | — | — | [transcript](tzUquakZRZg/transcript.md) |
+| 2026-12-20 | Starter Story | [I Built A Website That Made $95K in 45 Days](https://www.youtube.com/watch?v=b1PpbnrdTIA) | — | — | [transcript](b1PpbnrdTIA/transcript.md) |
+| 2026-12-20 | Ben Yanes | [Why You Still Feel Your Quads on a Glute-Focused Leg Press](https://www.youtube.com/watch?v=KICbnKiYNaQ) | — | — | [transcript](KICbnKiYNaQ/transcript.md) |
+| 2026-12-20 | Chris Williamson | [I used to dream of leaving this place. Now I’m back.](https://www.youtube.com/watch?v=zyJzzvtR-nM) | — | — | [transcript](zyJzzvtR-nM/transcript.md) |
+| 2026-12-20 | Alex Hormozi | [How To Make Money So Effectively It Feels ILLEGAL (2027)](https://www.youtube.com/watch?v=D_Np8NOkkXA) | — | — | [transcript](D_Np8NOkkXA/transcript.md) |
+| 2026-12-20 | Invest with Henry | [Don't Buy Nvidia Stock Until You See This Options Strategy](https://www.youtube.com/watch?v=hsMRbaOYtco) | — | — | [transcript](hsMRbaOYtco/transcript.md) |
 | 2026-12-20 | Big A | [I Finally Found It](https://www.youtube.com/watch?v=fvGqHu06VCc) | — | — | [transcript](fvGqHu06VCc/transcript.md) |
 | 2026-12-19 | Riley Brown | [AI Is About to Go Insane (6 Predictions for 2027)](https://www.youtube.com/watch?v=Uw8L2R6Mrbo) | — | — | [transcript](Uw8L2R6Mrbo/transcript.md) |
 | 2026-12-19 | Sean Nalewanyj | [What Lean People Understand That Most People Don’t](https://www.youtube.com/shorts/0ZbbHBzazIM) | — | — | [transcript](0ZbbHBzazIM/transcript.md) · Short |
