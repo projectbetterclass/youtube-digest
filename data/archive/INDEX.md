@@ -1,15 +1,22 @@
 # 📚 Library index
 
-12414 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12421 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-21 | Invest with Henry | [If You Have $100,000 Invested, You Need to Watch This NOW](https://www.youtube.com/watch?v=fmrzKhvp-sw) | — | — | [transcript](fmrzKhvp-sw/transcript.md) |
+| 2026-12-21 | David Carbutt | [The Most Devastating Joe Rogan & Elon Musk Comebacks](https://www.youtube.com/watch?v=Q2tVrpVmbDA) | — | — | [transcript](Q2tVrpVmbDA/transcript.md) |
+| 2026-12-21 | Chris Williamson | [The Life-Changing Philosophy That History Tried To Bury - Jonny Thomson (4K)](https://www.youtube.com/watch?v=NOIPNsfaRyE) | — | — | [transcript](NOIPNsfaRyE/transcript.md) |
+| 2026-12-21 | Sean Nalewanyj | [Apple Watches Are Bullsh*t](https://www.youtube.com/shorts/EGSWcALIUGY) | — | — | [transcript](EGSWcALIUGY/transcript.md) · Short |
+| 2026-12-21 | The Diary Of A CEO | [Passive Income Experts: Nobody Sees This 2027 Opportunity Yet! \| Daniel Priestley & Chris Koerner](https://www.youtube.com/watch?v=xxu6uc6Xxdc) | — | — | [transcript](xxu6uc6Xxdc/transcript.md) |
 | 2026-12-20 | Big A | [He Can't Handle It](https://www.youtube.com/watch?v=tzUquakZRZg) | — | — | [transcript](tzUquakZRZg/transcript.md) |
 | 2026-12-20 | Starter Story | [I Built A Website That Made $95K in 45 Days](https://www.youtube.com/watch?v=b1PpbnrdTIA) | — | — | [transcript](b1PpbnrdTIA/transcript.md) |
+| 2026-12-20 | David Carbutt | [Elon & Chamath: The UNTHINKABLE Is About to Happen to NVIDIA](https://www.youtube.com/watch?v=wJK4PUnfnxg) | — | — | [transcript](wJK4PUnfnxg/transcript.md) |
 | 2026-12-20 | Ben Yanes | [Why You Still Feel Your Quads on a Glute-Focused Leg Press](https://www.youtube.com/watch?v=KICbnKiYNaQ) | — | — | [transcript](KICbnKiYNaQ/transcript.md) |
 | 2026-12-20 | Chris Williamson | [I used to dream of leaving this place. Now I’m back.](https://www.youtube.com/watch?v=zyJzzvtR-nM) | — | — | [transcript](zyJzzvtR-nM/transcript.md) |
 | 2026-12-20 | Alex Hormozi | [How To Make Money So Effectively It Feels ILLEGAL (2027)](https://www.youtube.com/watch?v=D_Np8NOkkXA) | — | — | [transcript](D_Np8NOkkXA/transcript.md) |
+| 2026-12-20 | Felix & Friends (Goat Academy) | [When Stock Market Fall, Where Does All the Money That Was Lost Go? \| Felix Prehn](https://www.youtube.com/watch?v=GNEJcl0xWmQ) | — | — | [transcript](GNEJcl0xWmQ/transcript.md) |
 | 2026-12-20 | Invest with Henry | [Don't Buy Nvidia Stock Until You See This Options Strategy](https://www.youtube.com/watch?v=hsMRbaOYtco) | — | — | [transcript](hsMRbaOYtco/transcript.md) |
 | 2026-12-20 | Big A | [I Finally Found It](https://www.youtube.com/watch?v=fvGqHu06VCc) | — | — | [transcript](fvGqHu06VCc/transcript.md) |
 | 2026-12-19 | Riley Brown | [AI Is About to Go Insane (6 Predictions for 2027)](https://www.youtube.com/watch?v=Uw8L2R6Mrbo) | — | — | [transcript](Uw8L2R6Mrbo/transcript.md) |
