@@ -1,10 +1,11 @@
 # 📚 Library index
 
-12421 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12422 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-21 | Greg Isenberg | [Most Valuable Skill of 2027: Using GitHub + AI Agents](https://www.youtube.com/watch?v=JUw0z5xuh14) | — | — | [transcript](JUw0z5xuh14/transcript.md) |
 | 2026-12-21 | Invest with Henry | [If You Have $100,000 Invested, You Need to Watch This NOW](https://www.youtube.com/watch?v=fmrzKhvp-sw) | — | — | [transcript](fmrzKhvp-sw/transcript.md) |
 | 2026-12-21 | David Carbutt | [The Most Devastating Joe Rogan & Elon Musk Comebacks](https://www.youtube.com/watch?v=Q2tVrpVmbDA) | — | — | [transcript](Q2tVrpVmbDA/transcript.md) |
 | 2026-12-21 | Chris Williamson | [The Life-Changing Philosophy That History Tried To Bury - Jonny Thomson (4K)](https://www.youtube.com/watch?v=NOIPNsfaRyE) | — | — | [transcript](NOIPNsfaRyE/transcript.md) |
