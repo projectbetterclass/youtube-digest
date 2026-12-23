@@ -1,11 +1,19 @@
 # 📚 Library index
 
-12423 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12431 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-23 | Sean Nalewanyj | [Fitness Supplements Ranked (Legit Vs. Overrated)](https://www.youtube.com/shorts/1nW_mKpWPeA) | — | — | [transcript](1nW_mKpWPeA/transcript.md) · Short |
+| 2026-12-23 | Chris Williamson | [How 20 Seconds Can Change Your Entire Life](https://www.youtube.com/watch?v=NWfXB8uJKiQ) | — | — | [transcript](NWfXB8uJKiQ/transcript.md) |
+| 2026-12-23 | HealthyGamerGG | [Why Your ADHD Treatment Isn’t Working](https://www.youtube.com/watch?v=A2HL3J2I0H4) | — | — | [transcript](A2HL3J2I0H4/transcript.md) |
+| 2026-12-23 | David Carbutt | [Chamath's Chilling Warning: America Is About to Lose the AI Race](https://www.youtube.com/watch?v=VTncCa9-ba0) | — | — | [transcript](VTncCa9-ba0/transcript.md) |
+| 2026-12-22 | Ticker Symbol: YOU | [27 Innovations Arriving in 2027 (and How I'm Investing)](https://www.youtube.com/watch?v=bwDUwl5rGRE) | — | — | [transcript](bwDUwl5rGRE/transcript.md) |
+| 2026-12-22 | Sean Nalewanyj | [A man's true peak is 35-40 years old](https://www.youtube.com/shorts/ezzncv7C-R8) | — | — | [transcript](ezzncv7C-R8/transcript.md) · Short |
 | 2026-12-22 | Chris Williamson | [Sylvester Stallone Reflects On Hollywood Steroid Use](https://www.youtube.com/watch?v=xuPY071P8bM) | — | — | [transcript](xuPY071P8bM/transcript.md) |
+| 2026-12-22 | Felix & Friends (Goat Academy) | [The 2027 RESET Starts on This Date](https://www.youtube.com/watch?v=vU3-EBTaWqY) | — | — | [transcript](vU3-EBTaWqY/transcript.md) |
+| 2026-12-22 | David Carbutt | [Elon Musk's New Product is the Biggest Bet In Industrial History](https://www.youtube.com/watch?v=WEmHivt7wms) | — | — | [transcript](WEmHivt7wms/transcript.md) |
 | 2026-12-21 | Greg Isenberg | [Most Valuable Skill of 2027: Using GitHub + AI Agents](https://www.youtube.com/watch?v=JUw0z5xuh14) | — | — | [transcript](JUw0z5xuh14/transcript.md) |
 | 2026-12-21 | Invest with Henry | [If You Have $100,000 Invested, You Need to Watch This NOW](https://www.youtube.com/watch?v=fmrzKhvp-sw) | — | — | [transcript](fmrzKhvp-sw/transcript.md) |
 | 2026-12-21 | David Carbutt | [The Most Devastating Joe Rogan & Elon Musk Comebacks](https://www.youtube.com/watch?v=Q2tVrpVmbDA) | — | — | [transcript](Q2tVrpVmbDA/transcript.md) |
