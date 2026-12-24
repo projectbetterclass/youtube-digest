@@ -1,10 +1,14 @@
 # 📚 Library index
 
-12433 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12437 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-24 | David Carbutt | [Elon, Karp & Sam Altman Are Fighting Over ONE Thing](https://www.youtube.com/watch?v=hpVBGdMefsI) | — | — | [transcript](hpVBGdMefsI/transcript.md) |
+| 2026-12-24 | Chris Williamson | [The Best Moments Of Modern Wisdom (2026)](https://www.youtube.com/watch?v=lgDPFU0q6uc) | — | — | [transcript](lgDPFU0q6uc/transcript.md) |
+| 2026-12-24 | Felix & Friends (Goat Academy) | [This is What “ALWAYS” Happens Before a Silver Rally](https://www.youtube.com/watch?v=y9Apt_3AaZg) | — | — | [transcript](y9Apt_3AaZg/transcript.md) |
+| 2026-12-24 | The Diary Of A CEO | [Child Psychologist's Warning: We're Raising A Generation That's Too Soft! \| Dr Becky Kennedy](https://www.youtube.com/watch?v=cZsGxbTu6cg) | — | — | [transcript](cZsGxbTu6cg/transcript.md) |
 | 2026-12-23 | Greg Isenberg | [Get dangerously good at AI Agents in 2027 (Claude, Codex, Gemini)](https://www.youtube.com/watch?v=UWYktifEeEc) | — | — | [transcript](UWYktifEeEc/transcript.md) |
 | 2026-12-23 | Starter Story | [I Built an App That Makes $20K PER DAY](https://www.youtube.com/watch?v=WvUO9rmTiw8) | — | — | [transcript](WvUO9rmTiw8/transcript.md) |
 | 2026-12-23 | Sean Nalewanyj | [Fitness Supplements Ranked (Legit Vs. Overrated)](https://www.youtube.com/shorts/1nW_mKpWPeA) | — | — | [transcript](1nW_mKpWPeA/transcript.md) · Short |
