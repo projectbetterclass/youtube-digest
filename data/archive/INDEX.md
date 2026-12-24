@@ -1,10 +1,12 @@
 # 📚 Library index
 
-12431 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12433 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-23 | Greg Isenberg | [Get dangerously good at AI Agents in 2027 (Claude, Codex, Gemini)](https://www.youtube.com/watch?v=UWYktifEeEc) | — | — | [transcript](UWYktifEeEc/transcript.md) |
+| 2026-12-23 | Starter Story | [I Built an App That Makes $20K PER DAY](https://www.youtube.com/watch?v=WvUO9rmTiw8) | — | — | [transcript](WvUO9rmTiw8/transcript.md) |
 | 2026-12-23 | Sean Nalewanyj | [Fitness Supplements Ranked (Legit Vs. Overrated)](https://www.youtube.com/shorts/1nW_mKpWPeA) | — | — | [transcript](1nW_mKpWPeA/transcript.md) · Short |
 | 2026-12-23 | Chris Williamson | [How 20 Seconds Can Change Your Entire Life](https://www.youtube.com/watch?v=NWfXB8uJKiQ) | — | — | [transcript](NWfXB8uJKiQ/transcript.md) |
 | 2026-12-23 | HealthyGamerGG | [Why Your ADHD Treatment Isn’t Working](https://www.youtube.com/watch?v=A2HL3J2I0H4) | — | — | [transcript](A2HL3J2I0H4/transcript.md) |
