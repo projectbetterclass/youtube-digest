@@ -1,10 +1,11 @@
 # 📚 Library index
 
-12437 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12438 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-25 | Justin Sung | [If You Have a Poor Memory, I’ll Help You Fix It 12 Minutes](https://www.youtube.com/watch?v=VxVM9Q0fvvU) | — | — | [transcript](VxVM9Q0fvvU/transcript.md) |
 | 2026-12-24 | David Carbutt | [Elon, Karp & Sam Altman Are Fighting Over ONE Thing](https://www.youtube.com/watch?v=hpVBGdMefsI) | — | — | [transcript](hpVBGdMefsI/transcript.md) |
 | 2026-12-24 | Chris Williamson | [The Best Moments Of Modern Wisdom (2026)](https://www.youtube.com/watch?v=lgDPFU0q6uc) | — | — | [transcript](lgDPFU0q6uc/transcript.md) |
 | 2026-12-24 | Felix & Friends (Goat Academy) | [This is What “ALWAYS” Happens Before a Silver Rally](https://www.youtube.com/watch?v=y9Apt_3AaZg) | — | — | [transcript](y9Apt_3AaZg/transcript.md) |
