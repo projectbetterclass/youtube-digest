@@ -1,10 +1,13 @@
 # 📚 Library index
 
-12438 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12441 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-26 | Invest with Henry | [The Most Consistent Options Strategy](https://www.youtube.com/shorts/BflIkUT0yJo) | — | — | [transcript](BflIkUT0yJo/transcript.md) · Short |
+| 2026-12-25 | JulienHimself | [This Stops 95% Of INTROVERTS From Being Magnetic](https://www.youtube.com/watch?v=efCFaCcGMYE) | — | — | [transcript](efCFaCcGMYE/transcript.md) |
+| 2026-12-25 | Ben Yanes | [What Curtsy Lunges ACTUALLY Do to Your Glutes](https://www.youtube.com/watch?v=hm_GFAy35zc) | — | — | [transcript](hm_GFAy35zc/transcript.md) |
 | 2026-12-25 | Justin Sung | [If You Have a Poor Memory, I’ll Help You Fix It 12 Minutes](https://www.youtube.com/watch?v=VxVM9Q0fvvU) | — | — | [transcript](VxVM9Q0fvvU/transcript.md) |
 | 2026-12-24 | David Carbutt | [Elon, Karp & Sam Altman Are Fighting Over ONE Thing](https://www.youtube.com/watch?v=hpVBGdMefsI) | — | — | [transcript](hpVBGdMefsI/transcript.md) |
 | 2026-12-24 | Chris Williamson | [The Best Moments Of Modern Wisdom (2026)](https://www.youtube.com/watch?v=lgDPFU0q6uc) | — | — | [transcript](lgDPFU0q6uc/transcript.md) |
