@@ -45080,6 +45080,15 @@
       "transcript_available": false,
       "transcript_miss": "TranscriptsDisabled: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=S0LgRrHyqYg! This is"
     },
+    "S0qIOc2q9Zc": {
+      "channel": "Invest with Henry",
+      "had_materials": false,
+      "processed_at": "2026-12-27T09:14:29.083006+00:00",
+      "published": "2026-12-27T00:00:19+00:00",
+      "title": "Buying Options = Lottery Tickets?",
+      "transcript_available": false,
+      "transcript_miss": "RequestBlocked: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=S0qIOc2q9Zc! This is most"
+    },
     "S0ud9-UGnBk": {
       "channel": "HealthyGamerGG",
       "had_materials": false,

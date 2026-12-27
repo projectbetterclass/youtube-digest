@@ -1,10 +1,11 @@
 # 📚 Library index
 
-12444 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12445 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-27 | Invest with Henry | [Buying Options = Lottery Tickets?](https://www.youtube.com/shorts/S0qIOc2q9Zc) | — | — | [transcript](S0qIOc2q9Zc/transcript.md) · Short |
 | 2026-12-26 | Chris Williamson | [How To Escape The Traps Of A Dopamine Hole - Newel Of Knowledge (4K)](https://www.youtube.com/watch?v=D1spGsH2aXI) | — | — | [transcript](D1spGsH2aXI/transcript.md) |
 | 2026-12-26 | HealthyGamerGG | [Your Depression Doesn’t Start In Your Brain](https://www.youtube.com/watch?v=QJmCumUG4G8) | — | — | [transcript](QJmCumUG4G8/transcript.md) |
 | 2026-12-26 | Sean Nalewanyj | [You don't need to be sore to build muscle](https://www.youtube.com/shorts/kdNtcgmuDCg) | — | — | [transcript](kdNtcgmuDCg/transcript.md) · Short |
