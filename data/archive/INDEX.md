@@ -1,10 +1,19 @@
 # 📚 Library index
 
-12445 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12454 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-28 | Tom Nash | [The UNTHINKABLE is About to Happen to Stocks](https://www.youtube.com/watch?v=TUKpElrJyd4) | — | — | [transcript](TUKpElrJyd4/transcript.md) |
+| 2026-12-28 | Chris Williamson | [17 Lessons For 2027](https://www.youtube.com/watch?v=p3KOglDX_Lk) | — | — | [transcript](p3KOglDX_Lk/transcript.md) |
+| 2026-12-28 | Invest with Henry | [NVIDIA Is Too Cheap… Here's My $1,400 Trade](https://www.youtube.com/watch?v=AmfUCjwPz-Q) | — | — | [transcript](AmfUCjwPz-Q/transcript.md) |
+| 2026-12-28 | Vinh Giang | [I Just Turned 40. If You're In Your 20's or 30's, Watch This](https://www.youtube.com/watch?v=F0Z_13KLyvA) | — | — | [transcript](F0Z_13KLyvA/transcript.md) |
+| 2026-12-28 | The Diary Of A CEO | [There's A Hidden Switch Inside You That Ignites Right Before Death! \| Dr Anna Lembke](https://www.youtube.com/watch?v=IxI3B_XdulQ) | — | — | [transcript](IxI3B_XdulQ/transcript.md) |
+| 2026-12-28 | Invest with Henry | [Need Safe, Consistent Income?](https://www.youtube.com/shorts/ZzlJilVXltA) | — | — | [transcript](ZzlJilVXltA/transcript.md) · Short |
+| 2026-12-27 | Starter Story | [I Started This Business In College. It's About To Hit $5M ARR](https://www.youtube.com/watch?v=62rs5mQlPoM) | — | — | [transcript](62rs5mQlPoM/transcript.md) |
+| 2026-12-27 | Chris Williamson | [“Rome Never Fell, It Lived 1,000 More Years” - Tom Holland](https://www.youtube.com/watch?v=s0a0-VpYiSA) | — | — | [transcript](s0a0-VpYiSA/transcript.md) |
+| 2026-12-27 | Greg Isenberg | [Claude 3D Builds Will Create 1,000 Millionaires](https://www.youtube.com/watch?v=Y3W1Es5xiMo) | — | — | [transcript](Y3W1Es5xiMo/transcript.md) |
 | 2026-12-27 | Invest with Henry | [Buying Options = Lottery Tickets?](https://www.youtube.com/shorts/S0qIOc2q9Zc) | — | — | [transcript](S0qIOc2q9Zc/transcript.md) · Short |
 | 2026-12-26 | Chris Williamson | [How To Escape The Traps Of A Dopamine Hole - Newel Of Knowledge (4K)](https://www.youtube.com/watch?v=D1spGsH2aXI) | — | — | [transcript](D1spGsH2aXI/transcript.md) |
 | 2026-12-26 | HealthyGamerGG | [Your Depression Doesn’t Start In Your Brain](https://www.youtube.com/watch?v=QJmCumUG4G8) | — | — | [transcript](QJmCumUG4G8/transcript.md) |
