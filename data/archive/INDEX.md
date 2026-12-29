@@ -1,10 +1,13 @@
 # 📚 Library index
 
-12454 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12457 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-29 | Invest with Henry | [What Is an Option?](https://www.youtube.com/shorts/lud0uiXF8HE) | — | — | [transcript](lud0uiXF8HE/transcript.md) · Short |
+| 2026-12-28 | Greg Isenberg | [AI Agents for Marketing FULL COURSE (2027)](https://www.youtube.com/watch?v=ITJs0RaRNEc) | — | — | [transcript](ITJs0RaRNEc/transcript.md) |
+| 2026-12-28 | Riley Brown | [I Combined Claude, ChatGPT & Gemini (and Finally Solved Video Editing)](https://www.youtube.com/watch?v=r-36rTcO_h4) | — | — | [transcript](r-36rTcO_h4/transcript.md) |
 | 2026-12-28 | Tom Nash | [The UNTHINKABLE is About to Happen to Stocks](https://www.youtube.com/watch?v=TUKpElrJyd4) | — | — | [transcript](TUKpElrJyd4/transcript.md) |
 | 2026-12-28 | Chris Williamson | [17 Lessons For 2027](https://www.youtube.com/watch?v=p3KOglDX_Lk) | — | — | [transcript](p3KOglDX_Lk/transcript.md) |
 | 2026-12-28 | Invest with Henry | [NVIDIA Is Too Cheap… Here's My $1,400 Trade](https://www.youtube.com/watch?v=AmfUCjwPz-Q) | — | — | [transcript](AmfUCjwPz-Q/transcript.md) |
