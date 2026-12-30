@@ -19061,6 +19061,15 @@
       "transcript_available": false,
       "transcript_miss": "VideoUnplayable: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=BB08Z3vho5I! This is mos"
     },
+    "BBL98RIFTF8": {
+      "channel": "Invest with Henry",
+      "had_materials": false,
+      "processed_at": "2026-12-30T09:01:28.864587+00:00",
+      "published": "2026-12-30T00:00:26+00:00",
+      "title": "Is 2% a Month Good?",
+      "transcript_available": false,
+      "transcript_miss": "RequestBlocked: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=BBL98RIFTF8! This is most"
+    },
     "BBzFT-lsChY": {
       "channel": "JulienHimself",
       "had_materials": false,
@@ -52076,6 +52085,14 @@
       "processed_at": "2026-10-02T14:27:41.828605+00:00",
       "published": null,
       "title": "Trump\u2019s Controversial Plan to Eliminate Income Taxes",
+      "transcript_available": true
+    },
+    "WfL5Je8Mo5U": {
+      "channel": "Ben Yanes",
+      "had_materials": false,
+      "processed_at": "2026-12-30T09:01:11.968452+00:00",
+      "published": "2026-12-29T22:51:43+00:00",
+      "title": "Why Your Body Won\u2019t Let You Squat Like This",
       "transcript_available": true
     },
     "WfP-5YM571I": {

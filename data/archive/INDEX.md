@@ -1,10 +1,12 @@
 # 📚 Library index
 
-12461 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12463 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-30 | Invest with Henry | [Is 2% a Month Good?](https://www.youtube.com/shorts/BBL98RIFTF8) | — | — | [transcript](BBL98RIFTF8/transcript.md) · Short |
+| 2026-12-29 | Ben Yanes | [Why Your Body Won’t Let You Squat Like This](https://www.youtube.com/watch?v=WfL5Je8Mo5U) | — | — | [transcript](WfL5Je8Mo5U/transcript.md) |
 | 2026-12-29 | Chris Williamson | [“I Turned Down Money That Would’ve Changed My Life” - Sylvester Stallone](https://www.youtube.com/watch?v=Pgf76zHE_Yo) | — | — | [transcript](Pgf76zHE_Yo/transcript.md) |
 | 2026-12-29 | Invest with Henry | [My Rough Start Trading Options](https://www.youtube.com/shorts/bCEdu9ISXOE) | — | — | [transcript](bCEdu9ISXOE/transcript.md) · Short |
 | 2026-12-29 | Felix & Friends (Goat Academy) | [The 5 Key Lessons Investors Must Understand for 2027](https://www.youtube.com/watch?v=5ZMiAayLLeg) | — | — | [transcript](5ZMiAayLLeg/transcript.md) |
