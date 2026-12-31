@@ -1,11 +1,23 @@
 # 📚 Library index
 
-12464 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12476 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-31 | David Carbutt | [Elon Musk Just Declared War](https://www.youtube.com/watch?v=Rf0bJy-GUkI) | — | — | [transcript](Rf0bJy-GUkI/transcript.md) |
+| 2026-12-31 | HealthyGamerGG | [The Truth About People Who Don't Post On Social Media](https://www.youtube.com/watch?v=tw9O_TXF8TI) | — | — | [transcript](tw9O_TXF8TI/transcript.md) |
+| 2026-12-31 | David Carbutt | [Palmer Luckey's Building the Next Palantir](https://www.youtube.com/watch?v=deE2vGdWWM4) | — | — | [transcript](deE2vGdWWM4/transcript.md) |
+| 2026-12-31 | The Diary Of A CEO | [The SHOCKING Truth About The Pyramids No One Tells You \| Graham Hancock & More](https://www.youtube.com/watch?v=qsc5IrKVDPg) | — | — | [transcript](qsc5IrKVDPg/transcript.md) |
+| 2026-12-31 | Invest with Henry | [Why I Love the Wheel Strategy](https://www.youtube.com/shorts/tjFhqw7kHH4) | — | — | [transcript](tjFhqw7kHH4/transcript.md) · Short |
+| 2026-12-30 | Greg Isenberg | [The 4 Best AI Startup Ideas to Make $2,740/day in 2027](https://www.youtube.com/watch?v=HXrD7kddf9A) | — | — | [transcript](HXrD7kddf9A/transcript.md) |
+| 2026-12-30 | Riley Brown | [How to Get Ahead of AI in 2027 (10 Things to Know)](https://www.youtube.com/watch?v=e-OkRl8pPBY) | — | — | [transcript](e-OkRl8pPBY/transcript.md) |
+| 2026-12-30 | Invest with Henry | [I Started With Just $2,000](https://www.youtube.com/shorts/zlN0ywcxSN8) | — | — | [transcript](zlN0ywcxSN8/transcript.md) · Short |
 | 2026-12-30 | Starter Story | [How I Built It: $25K/Month Mobile App](https://www.youtube.com/watch?v=vJwTtUSi4NE) | — | — | [transcript](vJwTtUSi4NE/transcript.md) |
+| 2026-12-30 | Sean Nalewanyj | [Best Triceps Pushdown Variations (Tier List)](https://www.youtube.com/shorts/yeO3S12_SOM) | — | — | [transcript](yeO3S12_SOM/transcript.md) · Short |
+| 2026-12-30 | Chris Williamson | [What Endurance Athletes Can Teach Us About Pain - Ross Edgley](https://www.youtube.com/watch?v=EvcSAkkmiPI) | — | — | [transcript](EvcSAkkmiPI/transcript.md) |
+| 2026-12-30 | Felix & Friends (Goat Academy) | [Why the Global Monetary Reset Has Just Begun (Gold, Stock & Banks)](https://www.youtube.com/watch?v=0g2YQw6NeCw) | — | — | [transcript](0g2YQw6NeCw/transcript.md) |
+| 2026-12-30 | David Carbutt | [Elon Musk & NVIDIA: Something UNTHINKABLE Is Happening](https://www.youtube.com/watch?v=5DsPdoHm-Vc) | — | — | [transcript](5DsPdoHm-Vc/transcript.md) |
 | 2026-12-30 | Invest with Henry | [Is 2% a Month Good?](https://www.youtube.com/shorts/BBL98RIFTF8) | — | — | [transcript](BBL98RIFTF8/transcript.md) · Short |
 | 2026-12-29 | Ben Yanes | [Why Your Body Won’t Let You Squat Like This](https://www.youtube.com/watch?v=WfL5Je8Mo5U) | — | — | [transcript](WfL5Je8Mo5U/transcript.md) |
 | 2026-12-29 | Chris Williamson | [“I Turned Down Money That Would’ve Changed My Life” - Sylvester Stallone](https://www.youtube.com/watch?v=Pgf76zHE_Yo) | — | — | [transcript](Pgf76zHE_Yo/transcript.md) |
