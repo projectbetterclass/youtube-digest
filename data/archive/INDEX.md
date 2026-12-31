@@ -1,10 +1,11 @@
 # 📚 Library index
 
-12463 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12464 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2026-12-30 | Starter Story | [How I Built It: $25K/Month Mobile App](https://www.youtube.com/watch?v=vJwTtUSi4NE) | — | — | [transcript](vJwTtUSi4NE/transcript.md) |
 | 2026-12-30 | Invest with Henry | [Is 2% a Month Good?](https://www.youtube.com/shorts/BBL98RIFTF8) | — | — | [transcript](BBL98RIFTF8/transcript.md) · Short |
 | 2026-12-29 | Ben Yanes | [Why Your Body Won’t Let You Squat Like This](https://www.youtube.com/watch?v=WfL5Je8Mo5U) | — | — | [transcript](WfL5Je8Mo5U/transcript.md) |
 | 2026-12-29 | Chris Williamson | [“I Turned Down Money That Would’ve Changed My Life” - Sylvester Stallone](https://www.youtube.com/watch?v=Pgf76zHE_Yo) | — | — | [transcript](Pgf76zHE_Yo/transcript.md) |

@@ -92320,6 +92320,15 @@
       "transcript_available": false,
       "transcript_miss": "IpBlocked: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=vJtHtWhB8uw! This is most like"
     },
+    "vJwTtUSi4NE": {
+      "channel": "Starter Story",
+      "had_materials": false,
+      "processed_at": "2026-12-31T06:25:56.738735+00:00",
+      "published": "2026-12-30T18:00:20+00:00",
+      "title": "How I Built It: $25K/Month Mobile App",
+      "transcript_available": false,
+      "transcript_miss": "RequestBlocked: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=vJwTtUSi4NE! This is most"
+    },
     "vK-3aRTUYJo": {
       "channel": "New Money",
       "had_materials": false,
