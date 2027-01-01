@@ -1,10 +1,11 @@
 # 📚 Library index
 
-12476 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12477 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2027-01-01 | Big A | [Can We Just Be Honest About This](https://www.youtube.com/watch?v=bx1FTDJU_D8) | — | — | [transcript](bx1FTDJU_D8/transcript.md) |
 | 2026-12-31 | David Carbutt | [Elon Musk Just Declared War](https://www.youtube.com/watch?v=Rf0bJy-GUkI) | — | — | [transcript](Rf0bJy-GUkI/transcript.md) |
 | 2026-12-31 | HealthyGamerGG | [The Truth About People Who Don't Post On Social Media](https://www.youtube.com/watch?v=tw9O_TXF8TI) | — | — | [transcript](tw9O_TXF8TI/transcript.md) |
 | 2026-12-31 | David Carbutt | [Palmer Luckey's Building the Next Palantir](https://www.youtube.com/watch?v=deE2vGdWWM4) | — | — | [transcript](deE2vGdWWM4/transcript.md) |
