@@ -2192,6 +2192,11 @@
       "error": "",
       "slides": 0
     },
+    "CN4CfZTogaw": {
+      "at": "2027-01-02T08:04:02.035007+00:00",
+      "error": "ERROR: unable to download video data: HTTP Error 403: Forbidden",
+      "slides": 0
+    },
     "CNJJ5aNUPhc": {
       "at": "2026-10-06T22:10:17.877026+00:00",
       "error": "",
@@ -4611,6 +4616,11 @@
       "at": "2026-10-07T00:36:15.142493+00:00",
       "error": "",
       "slides": 3
+    },
+    "S53L_Onqscc": {
+      "at": "2027-01-02T08:07:25.534956+00:00",
+      "error": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CidFH5hmuvvE9a9N7bvhB'}",
+      "slides": 0
     },
     "S7YodtnpqI4": {
       "at": "2026-10-07T00:32:42.529164+00:00",

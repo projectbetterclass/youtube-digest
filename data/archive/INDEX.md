@@ -1,10 +1,17 @@
 # 📚 Library index
 
-12477 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
+12484 videos archived. This is the index for asking questions about the content — see the repo `CLAUDE.md` for how to answer.
 Each transcript link points to the full text under this folder.
 
 | Date | Channel | Video | Verdict | Takeaway | Sources |
 |---|---|---|---|---|---|
+| 2027-01-02 | Big A | [Did I Hit My 2026 Goals?](https://www.youtube.com/watch?v=RYtcSI_4ds0) | — | — | [transcript](RYtcSI_4ds0/transcript.md) |
+| 2027-01-01 | Justin Sung | [Learn to Learn in 12 Minutes](https://www.youtube.com/watch?v=CN4CfZTogaw) | — | — | [transcript](CN4CfZTogaw/transcript.md) |
+| 2027-01-01 | Sean Nalewanyj | [These 5 things don't build muscle...](https://www.youtube.com/shorts/z_rb2dThUCw) | — | — | [transcript](z_rb2dThUCw/transcript.md) · Short |
+| 2027-01-01 | Chris Williamson | [“Buying A Home Is A Stupid Investment” - Caleb Hammer](https://www.youtube.com/watch?v=JFk_cDxgAwo) | — | — | [transcript](JFk_cDxgAwo/transcript.md) |
+| 2027-01-01 | Alex Hormozi | [If You Want 2027 to Be the Best Year of Your Life, Watch This.](https://www.youtube.com/watch?v=S53L_Onqscc) | — | — | [transcript](S53L_Onqscc/transcript.md) |
+| 2027-01-01 | Felix & Friends (Goat Academy) | [The Biggest Gold & Stock Trap In Financial History Is Set](https://www.youtube.com/watch?v=OHPG5ZL99sk) | — | — | [transcript](OHPG5ZL99sk/transcript.md) |
+| 2027-01-01 | David Carbutt | [Elon Musk & Alex Karp: Everyone Has Underestimated This Warning](https://www.youtube.com/watch?v=DJ7KAVFD45Q) | — | — | [transcript](DJ7KAVFD45Q/transcript.md) |
 | 2027-01-01 | Big A | [Can We Just Be Honest About This](https://www.youtube.com/watch?v=bx1FTDJU_D8) | — | — | [transcript](bx1FTDJU_D8/transcript.md) |
 | 2026-12-31 | David Carbutt | [Elon Musk Just Declared War](https://www.youtube.com/watch?v=Rf0bJy-GUkI) | — | — | [transcript](Rf0bJy-GUkI/transcript.md) |
 | 2026-12-31 | HealthyGamerGG | [The Truth About People Who Don't Post On Social Media](https://www.youtube.com/watch?v=tw9O_TXF8TI) | — | — | [transcript](tw9O_TXF8TI/transcript.md) |
